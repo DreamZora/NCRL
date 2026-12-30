@@ -1,10 +1,10 @@
 # 美国法：何时能要求公开模型？ / U.S. law: When can model disclosure be required?
 
-2026-12-29 · [DGPL §§0, 2, 8–9, 18–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
+2026-12-29 · [NCRL §§0, 2, 8–9, 18–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
 
-**结论。** 如果团队依赖 DGPL 复制项目数据来训练模型，即使只在内部使用，也要按第 20 条公开模型。能否通过诉讼强制公开，取决于许可条件是否有效、有无可执行的合同承诺及法院能提供的救济。
+**结论。** 如果团队依赖 NCRL 复制项目数据来训练模型，即使只在内部使用，也要按第 20 条公开模型。能否通过诉讼强制公开，取决于许可条件是否有效、有无可执行的合同承诺及法院能提供的救济。
 
-**Conclusion.** A team relying on DGPL to copy project data for training must publish the model under §20 even for internal use. Whether a court will compel disclosure depends on the validity of the conditions, any enforceable contractual promises and the remedies available.
+**Conclusion.** A team relying on NCRL to copy project data for training must publish the model under §20 even for internal use. Whether a court will compel disclosure depends on the validity of the conditions, any enforceable contractual promises and the remedies available.
 
 **核验路径。** 先查每次复制是否需要许可，再查行为人是否有资格、是否履行公开条件，最后区分侵权与违约救济。
 
@@ -12,9 +12,9 @@
 
 ## 哪些行为需要许可？ / Which acts need permission?
 
-**先确定受保护的内容。** [美国版权法第 101–103、106 条](https://www.copyright.gov/title17/92chap1.html#101)保护原创表达，包括符合独创性要求的数据选编，保护范围不因汇编而扩及事实本身。按第 106 条区分复制、改编和向公众分发，逐项核对代码、文档、标注的权属与其他授权。第 18 条排除的是取得 DGPL 授权的资格，不能凭此认定每次访问都侵权。
+**先确定受保护的内容。** [美国版权法第 101–103、106 条](https://www.copyright.gov/title17/92chap1.html#101)保护原创表达，包括符合独创性要求的数据选编，保护范围不因汇编而扩及事实本身。按第 106 条区分复制、改编和向公众分发，逐项核对代码、文档、标注的权属与其他授权。第 18 条排除的是取得 NCRL 授权的资格，不能凭此认定每次访问都侵权。
 
-**Identify protected material first.** [17 U.S.C. §§101–103, 106](https://www.copyright.gov/title17/92chap1.html#101) protect original expression, including original selection or arrangement of data. Compiling facts does not confer rights in the facts themselves. Distinguish reproduction, adaptation and public distribution under §106. Check ownership and other grants for each piece of code, documentation and annotation. Section 18 excludes parties from DGPL grants; exclusion alone does not make every access an infringement.
+**Identify protected material first.** [17 U.S.C. §§101–103, 106](https://www.copyright.gov/title17/92chap1.html#101) protect original expression, including original selection or arrangement of data. Compiling facts does not confer rights in the facts themselves. Distinguish reproduction, adaptation and public distribution under §106. Check ownership and other grants for each piece of code, documentation and annotation. Section 18 excludes parties from NCRL grants; exclusion alone does not make every access an infringement.
 
 **按用途分别判断合理使用。** [第 107 条](https://www.copyright.gov/title17/92chap1.html#107)要求权衡使用目的及性质、作品性质、取用部分的数量与重要性、潜在市场影响。[加州北区 3:24-cv-05417，第 9、31 页](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf#page=9)认定案涉图书的训练复制属合理使用，却未将该结论扩及为常备书库获取的盗版副本。[第三巡回 25-2153，第 2、5、26–28 页](https://www.govinfo.gov/content/pkg/USCOURTS-ca3-25-02153/pdf/USCOURTS-ca3-25-02153-0.pdf#page=2)则认定，复制原创判例摘要训练用途相近、直接竞争的非生成式检索工具不属合理使用。两案都不能替代对具体项目的判断。
 

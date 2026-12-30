@@ -1,6 +1,6 @@
 # Delivery and evidence / 交付与取证
 
-[DGPL 1.0 — Draft 4](../LICENSE) · [中文参考译本](../LICENSE.zh-CN.md) · [Research / 研究依据](research/README.md)
+[NCRL 1.0 — Draft 4](../LICENSE) · [中文参考译本](../LICENSE.zh-CN.md) · [Research / 研究依据](research/README.md)
 
 **Ordinary users do not need to perform the checks below.** Under §21(d), using any host, collaboration tool or assistant for your own work does not make you responsible for the platform’s actions. These checks are for providers, trainers, distributors and rights holders acting in those roles.
 
@@ -31,15 +31,15 @@ For each source, identify the provider and processors, the basis for copying or 
 
 | Situation / 情形 | Who must act? / 谁负责？ |
 | --- | --- |
-| A user pastes code into an assistant with training on by default / 用户把代码粘贴给默认开启训练的助手 | No user breach or cure. The default triggers §18(b)(3) for the provider’s group, which cannot rely on DGPL even for inference.<br>用户未违约，无须补救。默认政策触发第 18(b)(3) 条，提供方集团即便仅做推理也不能依赖 DGPL。 |
+| A user pastes code into an assistant with training on by default / 用户把代码粘贴给默认开启训练的助手 | No user breach or cure. The default triggers §18(b)(3) for the provider’s group, which cannot rely on NCRL even for inference.<br>用户未违约，无须补救。默认政策触发第 18(b)(3) 条，提供方集团即便仅做推理也不能依赖 NCRL。 |
 | An eligible platform hosts or backs up a project / 有资格的平台托管或备份项目 | Process only as needed for the request. Delegate only to eligible processors. Delete unneeded copies; isolate any copies the law requires retaining.<br>仅为完成请求而处理，只能委托具备资格的处理方。删除不再需要的副本，隔离依法须留存的副本。 |
 | The platform changes its policy after upload / 上传后平台改了政策 | Users need not monitor or migrate. The provider must stop processing it lacks permission for. A default training claim triggers exclusion; changing one account setting cannot cure it.<br>用户无须监控或迁移。提供方须停止缺乏授权的处理。主张默认训练权会触发排除，改一个账户的设置不能解除排除。 |
 | A host collects public copies through an affiliate for its own model / 托管方通过关联实体收集公开副本训练自有模型 | Public access does not bypass §21(c). Verify the separate opt-in before collection. Apply §§19–20 to training.<br>公开访问不绕过第 21(c) 条。收集前核实单独主动同意。训练适用第 19–20 条。 |
 | A user orders fine-tuning / 用户委托微调 | Both trainer and commissioning party must meet §§19–20. No separate platform reuse occurs if the trainer acts only on the order. Adding inputs to a shared training pool requires §21(c) as well.<br>训练方与委托方均应遵守第 19–20 条。仅按委托代训不属于平台再利用。转入共用训练池还须遵守第 21(c) 条。 |
 
-**For rights holders evaluating a separate grant.** [GitHub’s standard terms A.14, D.3–D.5, E and J.3][github] distinguish the uploader’s own content from underlying third-party works. Opting out for future AI inputs and outputs does not switch off D.4. This matters when assessing the provider’s legal basis, not whether the user kept DGPL rights. [Platform analysis](research/platforms.md)
+**For rights holders evaluating a separate grant.** [GitHub’s standard terms A.14, D.3–D.5, E and J.3][github] distinguish the uploader’s own content from underlying third-party works. Opting out for future AI inputs and outputs does not switch off D.4. This matters when assessing the provider’s legal basis, not whether the user kept NCRL rights. [Platform analysis](research/platforms.md)
 
-**权利人评估独立授权时。** [GitHub 标准条款 A.14、D.3–D.5、E、J.3][github]区分上传者自己的内容与其他人创作的底层作品。对未来 AI 输入输出选择退出不会关闭 D.4 的授权。这关系到如何判断提供方的法律依据，不决定用户能否保留 DGPL 权利。[平台研究](research/platforms.md)
+**权利人评估独立授权时。** [GitHub 标准条款 A.14、D.3–D.5、E、J.3][github]区分上传者自己的内容与其他人创作的底层作品。对未来 AI 输入输出选择退出不会关闭 D.4 的授权。这关系到如何判断提供方的法律依据，不决定用户能否保留 NCRL 权利。[平台研究](research/platforms.md)
 
 ## 2. Signal a reservation / 让挖掘权利保留可被识别
 
@@ -69,25 +69,25 @@ Show the full license before transfer. Highlight group exclusion, publication ev
 
 **供律师调整的确认书示例。** 应附实际交付清单和被接受的许可全文。此确认书不用于限制公众获取模型包。
 
-> I am authorized to act for **[legal entity and registration jurisdiction]**. For **[materials and revisions]** supplied by **[provider]** to **[recipient]**, I accept the attached DGPL 1.0 — Draft 4 on behalf of that entity. We have reviewed the participating entities and control relationships against §18. We understand that exclusion affects all affiliates, that internal training counts, and that noncompliance can terminate permission. We undertake to satisfy §§19–21 for training under this grant, including timely public release and continued availability. We will not proceed under this grant if we cannot meet these duties.
+> I am authorized to act for **[legal entity and registration jurisdiction]**. For **[materials and revisions]** supplied by **[provider]** to **[recipient]**, I accept the attached NCRL 1.0 — Draft 4 on behalf of that entity. We have reviewed the participating entities and control relationships against §18. We understand that exclusion affects all affiliates, that internal training counts, and that noncompliance can terminate permission. We undertake to satisfy §§19–21 for training under this grant, including timely public release and continued availability. We will not proceed under this grant if we cannot meet these duties.
 >
-> 本人获 **[实体全称及注册地]** 授权。对于 **[交付方]** 向 **[接收方]** 交付的 **[材料及版本]**，本人代表该实体接受所附 DGPL 1.0 第 4 号草案。我们已按第 18 条核对参与主体及控制关系，了解排除及于全部关联实体、内部训练也触发公开义务，且不合规可能导致授权终止。我们承诺对依本授权开展的训练履行第 19–21 条，包括及时公开并持续提供下载。若无法履行，我们不会依据本授权开展该活动。
+> 本人获 **[实体全称及注册地]** 授权。对于 **[交付方]** 向 **[接收方]** 交付的 **[材料及版本]**，本人代表该实体接受所附 NCRL 1.0 第 4 号草案。我们已按第 18 条核对参与主体及控制关系，了解排除及于全部关联实体、内部训练也触发公开义务，且不合规可能导致授权终止。我们承诺对依本授权开展的训练履行第 19–21 条，包括及时公开并持续提供下载。若无法履行，我们不会依据本授权开展该活动。
 >
 > **Signatory, capacity, signature, date and time zone / 签署人、权限依据、签名、日期时间及时区：** __________
 
-For a separate negotiated data agreement, resolve signatory authority, permitted verification, confidentiality, proportionate remedies, governing law and forum with local counsel. Do not add restrictions to downstream DGPL grants (§10). Keep private evidence access-limited and only for a lawful, necessary period.
+For a separate negotiated data agreement, resolve signatory authority, permitted verification, confidentiality, proportionate remedies, governing law and forum with local counsel. Do not add restrictions to downstream NCRL grants (§10). Keep private evidence access-limited and only for a lawful, necessary period.
 
-另签数据交付协议时，与当地律师确定代表权限、核验范围、保密、适度救济、准据法和争议解决地。不得给下游 DGPL 授权追加限制（第 10 条）。内部证据应限定访问权限，只在合法且必要的期限内保存。
+另签数据交付协议时，与当地律师确定代表权限、核验范围、保密、适度救济、准据法和争议解决地。不得给下游 NCRL 授权追加限制（第 10 条）。内部证据应限定访问权限，只在合法且必要的期限内保存。
 
 ### Optional platform reuse / 平台再利用的单独选择
 
-Present the following separately, **off by default**, before collecting training inputs. Refusal must leave the underlying non-training service available. An unchecked box, an incomplete scope or missing authority means no reuse under DGPL.
+Present the following separately, **off by default**, before collecting training inputs. Refusal must leave the underlying non-training service available. An unchecked box, an incomplete scope or missing authority means no reuse under NCRL.
 
-下列选项须在收集训练输入前**单独展示、默认关闭**。拒绝不影响原有非训练服务。未选中、范围不完整或授权权限不足，均不得依 DGPL 再利用。
+下列选项须在收集训练输入前**单独展示、默认关闭**。拒绝不影响原有非训练服务。未选中、范围不完整或授权权限不足，均不得依 NCRL 再利用。
 
-> ☐ I authorize **[provider and named recipients, including affiliates]** to reuse **[identified material and revisions under my authority]** for **[training purpose, model or family]** from **[start]** to **[end]**, subject to DGPL 1.0 — Draft 4. I can withdraw at **[control]**. This does not waive publication duties.
+> ☐ I authorize **[provider and named recipients, including affiliates]** to reuse **[identified material and revisions under my authority]** for **[training purpose, model or family]** from **[start]** to **[end]**, subject to NCRL 1.0 — Draft 4. I can withdraw at **[control]**. This does not waive publication duties.
 >
-> ☐ 我同意 **[提供方及列明的接收方，含关联实体]** 于 **[开始日期]** 至 **[结束日期]** 依据 DGPL 1.0 第 4 号草案，将 **[我有权许可的材料及版本]** 再用于 **[训练目的、模型或模型家族]**。我可通过 **[入口]** 撤回。此选择不免除公开义务。
+> ☐ 我同意 **[提供方及列明的接收方，含关联实体]** 于 **[开始日期]** 至 **[结束日期]** 依据 NCRL 1.0 第 4 号草案，将 **[我有权许可的材料及版本]** 再用于 **[训练目的、模型或模型家族]**。我可通过 **[入口]** 撤回。此选择不免除公开义务。
 
 Record one decision per scope and authorized party, with the terms shown, authority and timestamp. Use one language version of the same control. Obtain a new choice before expanding scope. Make withdrawal as easy as opting in, stop further reuse including retained copies, and promptly notify recipients to stop too. Retain evidence securely and provide relevant proof on reasonable request by the affected licensor.
 

@@ -1,8 +1,8 @@
 # 跨境训练：向谁主张什么权利？ / Cross-border training: which claims against whom?
 
-2026-12-29 · [DGPL §§0, 2, 4, 8–10, 18–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
+2026-12-29 · [NCRL §§0, 2, 4, 8–10, 18–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
 
-**结论。** 假设同一集团的甲公司在一国建库，乙公司在另一国训练，丙公司在第三国提供模型服务。若乙错过第 20 条规定的公开期限，第 18 条使整个集团同时失去 DGPL 授权。但要求乙公开模型或向丙索赔时，仍要分别证明义务来源、行为和适用法上的责任。关联关系本身不能证明三家共同侵权。
+**结论。** 假设同一集团的甲公司在一国建库，乙公司在另一国训练，丙公司在第三国提供模型服务。若乙错过第 20 条规定的公开期限，第 18 条使整个集团同时失去 NCRL 授权。但要求乙公开模型或向丙索赔时，仍要分别证明义务来源、行为和适用法上的责任。关联关系本身不能证明三家共同侵权。
 
 **Conclusion.** Consider three companies in one group. A builds a corpus in one country, B trains in another, and C serves the model in a third. If B misses the §20 publication deadline, §18 excludes the whole group at once. To compel B to publish or recover damages from C, establish the basis of each obligation, the conduct and liability under applicable law separately. Affiliation alone does not prove joint infringement.
 

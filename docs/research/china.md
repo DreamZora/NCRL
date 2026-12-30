@@ -1,10 +1,10 @@
 # 中国大陆：如何落实训练公开义务？ / Mainland China: enforcing model disclosure
 
-2026-12-29 · [DGPL §§ 0, 2, 8–9, 12, 15–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
+2026-12-29 · [NCRL §§ 0, 2, 8–9, 12, 15–21](../../LICENSE) · [平台默认授权 / Platform defaults](platforms.md)
 
-**先证明训练者复制了什么，再证明谁承诺了什么。** 以下按权利范围、合同成立、数据合规和诉讼证据核对成文法、司法解释及最高人民法院（最高法）的审判指导意见。集团排除、公开内容和期限是 DGPL 的设计，不是法定处罚。
+**先证明训练者复制了什么，再证明谁承诺了什么。** 以下按权利范围、合同成立、数据合规和诉讼证据核对成文法、司法解释及最高人民法院（最高法）的审判指导意见。集团排除、公开内容和期限是 NCRL 的设计，不是法定处罚。
 
-**Identify what the trainer copied and who promised what.** This review checks legislation, judicial interpretations and Supreme People’s Court (SPC) guidance on rights, contract formation, data compliance and proof. Group exclusion, disclosure requirements and deadlines are DGPL terms, not statutory penalties.
+**Identify what the trainer copied and who promised what.** This review checks legislation, judicial interpretations and Supreme People’s Court (SPC) guidance on rights, contract formation, data compliance and proof. Group exclusion, disclosure requirements and deadlines are NCRL terms, not statutory penalties.
 
 ## 训练复制与权重 / Training copies and weights
 
@@ -12,9 +12,9 @@
 
 Record who owns the code and text and what makes the selection or arrangement of the corpus original. Copyright in a compilation does not confer ownership of every fact. Assess downloads, storage copies, training and outputs separately. Exceptions for limited research copying or studying software design principles do not automatically cover bulk training. [Copyright Law, arts. 3, 10, 15, 24, 26, 29][copyright]; [Software Protection Regulations, arts. 6, 17][software].
 
-最高法[法发〔2026〕10 号第 12、16 点][opinion]分别处理生成内容侵权、数据权益。[起草解读][commentary]明确，意见未统一认定未经许可使用作品训练大模型的性质。因此，第 19–20 条把公开模型作为获准复制等行为的条件，不预设权重是改编作品。经营者以不正当手段取得、使用其他经营者合法持有的数据，损害其权益并扰乱竞争秩序的，另查[《反不正当竞争法》第 13 条][competition]；单凭违反 DGPL 不足。
+最高法[法发〔2026〕10 号第 12、16 点][opinion]分别处理生成内容侵权、数据权益。[起草解读][commentary]明确，意见未统一认定未经许可使用作品训练大模型的性质。因此，第 19–20 条把公开模型作为获准复制等行为的条件，不预设权重是改编作品。经营者以不正当手段取得、使用其他经营者合法持有的数据，损害其权益并扰乱竞争秩序的，另查[《反不正当竞争法》第 13 条][competition]；单凭违反 NCRL 不足。
 
-[SPC Opinion No. 10 of 2026, points 12 and 16][opinion] addresses infringing outputs and data rights. The [drafters’ commentary][commentary] confirms that the Opinion leaves unauthorized training on copyrighted works unresolved. Sections 19–20 therefore condition permission for acts such as copying on disclosure, without assuming weights are adaptations. Separately, [Anti-Unfair Competition Law, art. 13][competition] concerns improper acquisition or use of another business’s lawfully held data that harms its interests and disrupts competition. A DGPL breach alone is insufficient.
+[SPC Opinion No. 10 of 2026, points 12 and 16][opinion] addresses infringing outputs and data rights. The [drafters’ commentary][commentary] confirms that the Opinion leaves unauthorized training on copyrighted works unresolved. Sections 19–20 therefore condition permission for acts such as copying on disclosure, without assuming weights are adaptations. Separately, [Anti-Unfair Competition Law, art. 13][competition] concerns improper acquisition or use of another business’s lawfully held data that harms its interests and disrupts competition. An NCRL breach alone is insufficient.
 
 ## 谁受约束 / Who is bound
 
@@ -28,9 +28,9 @@ Before delivering a controlled corpus, obtain separate acceptance of the exact v
 
 ## 能训练不等于能公开 / Training and disclosure require separate checks
 
-向境内公众提供生成式人工智能服务，须核验数据、基础模型来源及知识产权与个人信息合规；不向境内公众提供此类服务的内部研发不适用[《生成式人工智能服务管理暂行办法》第 2、7 条][genai]所述监管要求，仍须遵守其他适用法律。处理合法公开的个人信息应限于合理范围，尊重明确拒绝；对个人权益有重大影响的，须依法取得同意。向公众披露须另核依据；依同意公开须取得单独同意。第 20 条清单不得泄露个人信息，受限数据用合规说明或替代方案；仍无法合法履行就不要依 DGPL 开训。[《个人信息保护法》第 13、25、27 条][pipl]；[最高法意见第 6 点][opinion]。
+向境内公众提供生成式人工智能服务，须核验数据、基础模型来源及知识产权与个人信息合规；不向境内公众提供此类服务的内部研发不适用[《生成式人工智能服务管理暂行办法》第 2、7 条][genai]所述监管要求，仍须遵守其他适用法律。处理合法公开的个人信息应限于合理范围，尊重明确拒绝；对个人权益有重大影响的，须依法取得同意。向公众披露须另核依据；依同意公开须取得单独同意。第 20 条清单不得泄露个人信息，受限数据用合规说明或替代方案；仍无法合法履行就不要依 NCRL 开训。[《个人信息保护法》第 13、25、27 条][pipl]；[最高法意见第 6 点][opinion]。
 
-Providers of generative AI services to the mainland public must check data and base-model provenance, IP and personal information compliance. Internal R&D not offering such services to that public falls outside the [Interim Measures, arts. 2, 7][genai], but other laws still apply. Process lawfully public personal information only within reasonable limits, respect express objections, and obtain consent as required for significant impacts on individual rights and interests. Public disclosure needs its own legal basis; if relying on consent, obtain separate consent. Keep personal information out of the public manifest, describe restricted data or supply lawful alternatives under § 20, and do not train under DGPL if compliance remains impossible. [Personal Information Protection Law, arts. 13, 25, 27][pipl]; [SPC Opinion, point 6][opinion].
+Providers of generative AI services to the mainland public must check data and base-model provenance, IP and personal information compliance. Internal R&D not offering such services to that public falls outside the [Interim Measures, arts. 2, 7][genai], but other laws still apply. Process lawfully public personal information only within reasonable limits, respect express objections, and obtain consent as required for significant impacts on individual rights and interests. Public disclosure needs its own legal basis; if relying on consent, obtain separate consent. Keep personal information out of the public manifest, describe restricted data or supply lawful alternatives under § 20, and do not train under NCRL if compliance remains impossible. [Personal Information Protection Law, arts. 13, 25, 27][pipl]; [SPC Opinion, point 6][opinion].
 
 ## 证据与救济 / Evidence and remedies
 

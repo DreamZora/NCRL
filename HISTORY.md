@@ -1,16 +1,24 @@
-# DGPL 演进记录 / Design history
+# NCRL 演进记录 / Design history
 
-## 2026-12-29 · 1.0 Draft 4 / 草案 4
+## 2026-12-30 · DGPL → NCRL · 1.0 Draft 4 / 草案 4
 
-[Current license / 现行草案](LICENSE) · [中文参考译本](LICENSE.zh-CN.md) · [Safe harbors and restoration / 安全港与恢复](docs/research/safe-harbors.md)
+[Current license / 现行草案](LICENSE) · [中文参考译本](LICENSE.zh-CN.md)
+
+DGPL was renamed **No-Capture Reciprocal License (NCRL)**. The name reflects the two central rules: conduct-based exclusion and reciprocal model publication. The license remains at **1.0 Draft 4** under the identifier `LicenseRef-NCRL-1.0-draft.4`. The substantive terms are unchanged. Existing grants retain their original text and identifier (§14).
+
+DGPL 更名为**反攫取互惠许可证（NCRL）**。新名称体现两项核心规则：按行为排除，以及训练后公开模型的互惠义务。版本仍为 **1.0 第 4 号草案**，新标识符为 `LicenseRef-NCRL-1.0-draft.4`。实质条款不变，既有授权沿用原文本和标识符（第 14 条）。
+
+## 2026-12-29 · DGPL 1.0 Draft 4 / 草案 4
+
+[DGPL Draft 4 archive / 更名前的草案 4 存档](versions/1.0-draft.4/LICENSE) · [中文存档](versions/1.0-draft.4/LICENSE.zh-CN.md) · [Safe harbors and restoration / 安全港与恢复](docs/research/safe-harbors.md)
 
 **No grace period for platform breaches.** Under §§8 and 18(b)(4), even a breach outside training by an operator, a processor acting for it or an affiliate of either triggers immediate group exclusion. No individual reinstatement, silence or pending notice allows continued use. Section 21(d) still protects independent users.
 
 **平台违约不设宽限期。** 依第 8 条和第 18(b)(4) 条，运营者、代其行事的处理方或任一方的关联实体违约，即使与训练无关，也立即触发集团排除。不得以单独恢复、许可人沉默或通知尚未送达为由继续使用。独立用户仍受第 21(d) 条保护。
 
-**Restoration.** Stopping the violation is only the first step. The entire group must complete remediation and maintain publicly verifiable compliance for 30 consecutive days. A new trigger or interruption resets the count. Only the narrow permission to fulfill prior disclosure and notice duties survives. The current identifier is `LicenseRef-DGPL-1.0-draft.4`.
+**Restoration.** Stopping the violation is only the first step. The entire group must complete remediation and maintain publicly verifiable compliance for 30 consecutive days. A new trigger or interruption resets the count. Only the narrow permission to fulfill prior disclosure and notice duties survives. Before the rename, this draft used `LicenseRef-DGPL-1.0-draft.4`.
 
-**恢复授权。** 停止违规只是第一步。全集团须完成整改，并连续 30 日维持可公开核验的合规状态。再次触发排除或核验中断，计时归零。期间仅保留履行既有公开和通知义务必需的有限许可。当前标识符为 `LicenseRef-DGPL-1.0-draft.4`。
+**恢复授权。** 停止违规只是第一步。全集团须完成整改，并连续 30 日维持可公开核验的合规状态。再次触发排除或核验中断，计时归零。期间仅保留履行既有公开和通知义务必需的有限许可。更名前的草案标识符为 `LicenseRef-DGPL-1.0-draft.4`。
 
 ## 2026-12-29 · 1.0 Draft 3 / 草案 3
 
@@ -32,9 +40,9 @@
 
   **第 8、18(c)、(f) 条。** 保留原有期限。集团立即被排除，全面整改达到可核验状态并持续 30 日后才恢复资格。第 8 条首次通知后的补救另计。两者都不允许在排除期间继续训练。
 
-Use `LicenseRef-DGPL-1.0-draft.3` for newly authorized revisions. Section 14 leaves existing grants unchanged.
+Draft 3 used `LicenseRef-DGPL-1.0-draft.3` for newly authorized revisions. Section 14 left existing grants unchanged.
 
-新获授权的修订版本使用 `LicenseRef-DGPL-1.0-draft.3`。依第 14 条，既有授权不自动变更。
+草案 3 中，新获授权的修订版本使用 `LicenseRef-DGPL-1.0-draft.3`。依第 14 条，既有授权不自动变更。
 
 ## 2026-12-29 · 1.0 Draft 2 / 草案 2
 

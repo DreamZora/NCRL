@@ -1,5 +1,5 @@
-DGPL 1.0 — Draft 4
-SPDX-License-Identifier: LicenseRef-DGPL-1.0-draft.4
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 4
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.4
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–21 are integral to every grant.
@@ -11,7 +11,7 @@ including to apply it to other works, is independent of the grants below.
 0. Works and acts
 
 The Work is the material a rights holder designates under this version
-of DGPL. It can include software, documentation, examples, research,
+of NCRL. It can include software, documentation, examples, research,
 datasets, annotations, benchmarks, configurations or model parameters.
 Each licensor grants only rights it can license. A designation does not
 cover independent third-party material simply because it is nearby.
@@ -75,7 +75,7 @@ sections 13 and 18–21 where applicable.
 
 Licensors expressly reserve text and data mining rights wherever
 reservation is possible, including under Article 4(3) of EU Directive
-2019/790. DGPL licenses mining only on these terms. Nothing here
+2019/790. NCRL licenses mining only on these terms. Nothing here
 restricts acts lawful without this license, including fair use,
 mandatory research exceptions and use of unprotected facts or ideas.
 Section 21(e) distinguishes actual independent rights from claims
@@ -100,13 +100,13 @@ subject to the free access requirements below.
 5. Sharing modified Source
 
 Meet section 4, identify the changes and their dates prominently, and
-license the entire resulting work under this same version of DGPL.
+license the entire resulting work under this same version of NCRL.
 Interactive interfaces that display legal notices must identify the
 applicable license, how to obtain it, the right to redistribute and
 the absence of warranty where applicable.
 
 Separate, independent works assembled on the same medium or in the
-same collection do not become subject to DGPL merely by aggregation.
+same collection do not become subject to NCRL merely by aggregation.
 Packaging a single combined work as separate components does not
 remove the obligation to license the whole.
 
@@ -148,7 +148,7 @@ the affected source files. They cannot waive another licensor's rights.
 
 Recipients may remove additional permissions when Sharing and disregard
 other added restrictions not authorized here. Sections 18–21 and all
-eligibility and publication conditions are part of DGPL itself. They
+eligibility and publication conditions are part of NCRL itself. They
 cannot be removed as additional terms.
 
 8. Termination and restoration
@@ -168,7 +168,7 @@ For other breaches, rights from each licensor resume provisionally
 only after all violations cease and are fully remedied, unless that
 licensor finally terminates them. Restoration is permanent if the
 licensor gives no reasonable notice within 60 days after cessation,
-or if this is its first notice to you under DGPL and you fully cure
+or if this is its first notice to you under NCRL and you fully cure
 within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
@@ -192,14 +192,14 @@ must have another lawful basis.
 10. Downstream rights
 
 Each eligible recipient obtains rights directly from the licensors
-on these terms, not by sublicense. DGPL gives no one authority to
+on these terms, not by sublicense. NCRL gives no one authority to
 accept platform training terms on another rights holder's behalf.
 A transfer of control, merger, division or transfer of a business
 gives an eligible successor access to the Corresponding Source its
 predecessor holds or can reasonably obtain. No transaction passes
 rights to an excluded party.
 
-Do not restrict the exercise of DGPL rights further, including through
+Do not restrict the exercise of NCRL rights further, including through
 royalties, conflicting contracts or patent claims against authorized
 acts. You need not police unrelated recipients. Section 18 governs
 directed supply and action for others.
@@ -224,14 +224,14 @@ Patent permissions you grant to selected recipients as part of the
 same distribution arrangement extend to all eligible recipients of
 that work and its Modifications. Do not Share under an arrangement
 that pays a distributor according to distribution volume in return
-for patent protection that denies or penalizes a DGPL right. Other
+for patent protection that denies or penalizes an NCRL right. Other
 patent defenses and implied licenses remain available.
 
 12. Conflicting obligations
 
 An order, contract, duty of confidentiality or third-party license
 that prevents compliance does not excuse it. If you cannot meet both
-sets of obligations, do not undertake the affected act under DGPL.
+sets of obligations, do not undertake the affected act under NCRL.
 In particular, do not start training if the required release would
 violate law or rights you cannot clear.
 
@@ -327,12 +327,12 @@ together or through others, engage in any of these practices:
       content by default, or rely on such a default to collect, supply
       or train on that content. Section 21 defines these terms. The
       default itself suffices, whether or not training has begun, the
-      content is under DGPL, an opt-out exists or a separate grant is
+      content is under NCRL, an opt-out exists or a separate grant is
       asserted. This is an eligibility test, not a finding of unlawful
       training. Users do not trigger it merely by using the platform.
 
   (4) A platform operator, a processor acting for it or any affiliate
-      of either exceeds a DGPL grant or violates any DGPL condition.
+      of either exceeds an NCRL grant or violates any NCRL condition.
       This applies even if the breach is unintentional or does not
       involve training. Ordinary independent use under section 21(d)
       is not a breach.
@@ -347,12 +347,12 @@ external offer under (ii). One noncommercial test is exempt from (ii)
 for up to 90 consecutive days from first external access per family.
 The exemption ends on commercial use or expiry, whichever comes first.
 Continued selective access then counts immediately. Renaming does not
-restart the period. None of these rules delays or excuses a DGPL release.
+restart the period. None of these rules delays or excuses an NCRL release.
 
 (d) Simultaneous effect. At the triggering act or missed deadline,
 every member and affiliate in (a) is excluded in full, simultaneously,
 without notice, whether or not it participated, knew or benefited.
-Except for the narrow compliance permission in section 8, no DGPL
+Except for the narrow compliance permission in section 8, no NCRL
 rights arise or continue for any of them on existing or future copies.
 This includes running, copying, scraping, training, evaluation, hosting,
 modification and distribution to the extent permission is required.
@@ -371,7 +371,7 @@ excluded Group are excluded for those acts, including acts by automated
 systems. Unrelated clients and independent activities are unaffected
 unless the provider itself is an affiliate. You must not knowingly
 provide Covered Material, access to it or related services for an
-excluded party to perform an act requiring permission under DGPL.
+excluded party to perform an act requiring permission under NCRL.
 General public hosting, required publication and ordinary use under
 section 21(d) are not directed supply. Knowing the platform's policies
 or exclusion does not by itself change that result. No such act gives
@@ -422,7 +422,7 @@ and processing history with training inputs or in a linked manifest
 throughout conversion and ingestion. When supplying intermediate
 datasets, synthetic examples, features or teacher outputs prepared
 from Covered Material for such training, pass on the record and these
-terms and license your rights in those materials under DGPL. Before
+terms and license your rights in those materials under NCRL. Before
 directed delivery of Covered Material or such intermediates for
 training, including to a contractor, obtain express acceptance of this
 license, highlighting sections 18–21. Document the accepting party,
@@ -431,7 +431,7 @@ the notices and manifest, not an acceptance gate. Do not route training
 through a party that cannot comply.
 
 (c) Results. Release each model produced by the training, including
-each trained component with its required base, under this same DGPL
+each trained component with its required base, under this same NCRL
 version with the complete Model Source. This is a condition on use
 of the inputs whether or not the result itself is copyrightable.
 It applies again when you build on the resulting parameters, merge,
@@ -442,7 +442,7 @@ base. An independent base is not relicensed by this provision.
 
 Before starting, secure the necessary publication rights and assess
 privacy risks in both the source package and the resulting weights.
-If you commission or perform training under DGPL, you are responsible
+If you commission or perform training under NCRL, you are responsible
 for compliance. A single complete publication on behalf of all
 responsible parties satisfies them all.
 
@@ -472,7 +472,7 @@ to run, study, modify, retrain and redistribute the actual model:
       changes, notices, this license and instructions for obtaining
       and verifying the components.
 
-Publish your portions under this version of DGPL. Independent components
+Publish your portions under this version of NCRL. Independent components
 retain their own compatible terms. Exact, freely downloadable versions
 may be linked instead of duplicated if you ensure continued access.
 Recipients must be able to exercise the rights above for the complete
@@ -527,9 +527,9 @@ Default-on or preselected settings, failure to opt out, silence,
 upload, publication, forking, continued use, general assent to terms,
 bundled service-improvement language and unilateral changes do not
 constitute that choice. None creates, expands or replaces permission
-under DGPL, waives a mining reservation or excuses publication.
+under NCRL, waives a mining reservation or excuses publication.
 
-(c) Prior opt-in. DGPL permits Platform Reuse of Covered Material
+(c) Prior opt-in. NCRL permits Platform Reuse of Covered Material
 or section 19(b) intermediates only if, before collection for that
 purpose, the provider obtains a voluntary, separate, affirmative
 opt-in from the rights holders or authorized representatives with
@@ -545,7 +545,7 @@ the period of reliance; provide relevant proof to the affected licensor
 on reasonable request, protecting unrelated and personal information.
 Pass the scope and provenance to each training recipient. Obtain a
 fresh opt-in before any expansion. Allow withdrawal as easily as assent
-and stop future reuse under DGPL upon withdrawal, including from
+and stop future reuse under NCRL upon withdrawal, including from
 retained copies. Notify each recipient relying on that opt-in promptly;
 they too must stop. Withdrawal does not undo past compliant acts or
 discharge accrued publication obligations.
@@ -560,7 +560,7 @@ purposes, you may use any platform, even an excluded one, to host,
 publish, fork, sync, back up, collaborate, search, request inference
 or otherwise work with Covered Material. You need not investigate
 the provider, review or negotiate its terms, change settings, opt out,
-monitor its conduct, stop submissions or migrate to keep DGPL rights.
+monitor its conduct, stop submissions or migrate to keep NCRL rights.
 This protection continues if the provider changes terms, retains data,
 trains or otherwise acts outside its permission.
 
@@ -569,7 +569,7 @@ with the provider, commissioning training or authorizing reuse.
 It requires no separate notice, contract or permission check under
 sections 2, 4–6, 12, 18 or 19. No act of the provider is attributed
 to you merely because you used the service. A conflict between the
-provider's terms and its own DGPL duties does not bar your ordinary
+provider's terms and its own NCRL duties does not bar your ordinary
 use under section 12.
 
 Your own distribution to others, network operation, training,
@@ -579,14 +579,14 @@ party or intentionally routing its training through a user account
 is not independent use. The safe harbor gives the provider no rights.
 
 (e) Independent rights. Calling a platform term an independent grant
-does not satisfy this section or defeat section 18. DGPL neither
+does not satisfy this section or defeat section 18. NCRL neither
 creates nor cancels a legally effective grant made outside it. Such
 a grant stands on its own authority and scope under applicable law;
-it cannot supply missing rights from others through DGPL. Section 2
+it cannot supply missing rights from others through NCRL. Section 2
 continues to protect acts that do not require this license.
 
 (f) Provider duties from receipt. For every act requiring permission
-under DGPL, each platform operator and processor must itself qualify
+under NCRL, each platform operator and processor must itself qualify
 and comply from the first collection, copy or extraction, whether
 the data comes from users, public sources or intermediaries. The
 provider, not the user, must establish its authority, preserve supplied
@@ -594,7 +594,7 @@ rights information and keep service copies separate from training
 inputs. A provider cannot borrow the user's grant or shift these
 conditions to the user through its terms, defaults or delegates.
 
-For ordinary service, DGPL permits only processing, retention and
+For ordinary service, NCRL permits only processing, retention and
 onward transfer necessary to fulfill the user's request. Delegate
 processing only to eligible parties acting on those instructions.
 This does not prevent user-directed publication or distribution;
@@ -606,6 +606,6 @@ improvement or training. Platform Reuse requires opt-in under (c) before
 collection for that purpose. Sections 18–20, including the release
 deadlines, apply separately to all training. If a provider
 lacks the necessary permission, it must not begin or continue the
-affected processing under DGPL. Exclusion under section 18 controls
+affected processing under NCRL. Exclusion under section 18 controls
 even for ordinary service. Section 8 alone governs acts needed to
 meet outstanding disclosure obligations during exclusion.

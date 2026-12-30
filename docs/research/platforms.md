@@ -1,10 +1,10 @@
 # Does a default setting authorize training? / 平台默认开启就能训练吗？
 
-2026-12-29 · [DGPL 1.0 — Draft 4, §§2, 18–21](../../LICENSE) · [Delivery and evidence / 交付与取证](../implementation.md)
+2026-12-29 · [NCRL 1.0 — Draft 4, §§2, 18–21](../../LICENSE) · [Delivery and evidence / 交付与取证](../implementation.md)
 
-**Under DGPL, no.** Draft 1 left independent permissions intact without specifying what a platform could infer from a default. Draft 2 separated a provider’s reuse of material obtained through its service from independent training under §§19–20. For the former, §21 requires a separate, affirmative, verifiable choice by someone with authority. Silence, public visibility, a preselected setting or failure to opt out cannot supply that choice. Under §18(b)(3), putting such a default into effect can disqualify the provider’s group before any training takes place. That test is distinct from whether a separate contract is enforceable.
+**Under NCRL, no.** Draft 1 left independent permissions intact without specifying what a platform could infer from a default. Draft 2 separated a provider’s reuse of material obtained through its service from independent training under §§19–20. For the former, §21 requires a separate, affirmative, verifiable choice by someone with authority. Silence, public visibility, a preselected setting or failure to opt out cannot supply that choice. Under §18(b)(3), putting such a default into effect can disqualify the provider’s group before any training takes place. That test is distinct from whether a separate contract is enforceable.
 
-**仅凭默认设置，不能依据 DGPL 训练。** 草案 1 保留了独立授权，但没有具体说明平台能否依据默认设置推定许可。草案 2 区分平台将提供服务时取得的材料转作训练与第 19–20 条下的独立训练。前者须依第 21 条取得有权授权者单独、主动、可核验的选择。沉默、公开可见、预先勾选或未退出均不能替代。按第 18(b)(3) 条，实施这类默认安排就可能使提供方整个集团在训练开始前丧失资格。该判断与另一份合同能否执行是两个问题。
+**仅凭默认设置，不能依据 NCRL 训练。** 草案 1 保留了独立授权，但没有具体说明平台能否依据默认设置推定许可。草案 2 区分平台将提供服务时取得的材料转作训练与第 19–20 条下的独立训练。前者须依第 21 条取得有权授权者单独、主动、可核验的选择。沉默、公开可见、预先勾选或未退出均不能替代。按第 18(b)(3) 条，实施这类默认安排就可能使提供方整个集团在训练开始前丧失资格。该判断与另一份合同能否执行是两个问题。
 
 **Draft 3 moves the check to the provider.** Under §21(d), an independent user may choose any service without auditing its settings, even when the provider is excluded. The provider cannot rely on the user’s permission. Section 21(f) conditions its own copying or extraction from intake, not just from the first training run. A user who actually commissions training remains responsible under §§19–20. [User protection and restoration](safe-harbors.md)
 
