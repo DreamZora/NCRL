@@ -1,6 +1,6 @@
 # Delivery and evidence / 交付与取证
 
-[NCRL 1.0 — Draft 5](../LICENSE) · [中文参考译本](../LICENSE.zh-CN.md) · [Research / 研究依据](research/README.md)
+[NCRL 1.0 — Draft 6](../LICENSE) · [中文参考译本](../LICENSE.zh-CN.md) · [Research / 研究依据](research/README.md)
 
 **Ordinary users do not need to perform the checks below.** Under §21(d), using any host, collaboration tool or assistant for your own work does not make you responsible for the platform’s actions. These checks are for providers, trainers, distributors and rights holders acting in those roles.
 
@@ -12,29 +12,21 @@
 
 ## Optional project terms / 项目可选附约
 
-**Default:** use the [Draft 5 license](../LICENSE) alone. No Schedule is active. Ordinary output follows §0. Choosing the [election form](../schedules/election.md) does not change the SPDX reference: use `LicenseRef-NCRL-1.0-draft.5` and identify the elected Schedule separately.
+**Default:** use the [Draft 6 license](../LICENSE) alone. No Schedule is active. Choosing the [election form](../schedules/election.md) does not change the SPDX reference: use `LicenseRef-NCRL-1.0-draft.6` and identify the elected Schedule separately.
 
-**默认路径：** 仅采用[第 5 号草案](../LICENSE)，不启用附约。普通输出适用第 0 条。使用[选用声明表](../schedules/election.md)不改变 SPDX 引用；仍用 `LicenseRef-NCRL-1.0-draft.5`，另列附约名称和版本。
+**默认路径：** 仅采用[第 6 号草案](../LICENSE)，不启用附约。使用[选用声明表](../schedules/election.md)不改变 SPDX 引用；仍用 `LicenseRef-NCRL-1.0-draft.6`，另列附约名称和版本。
 
 1. **Define the change.** Choose an exception, an additional duty or both. Record the exact grant, the holder’s authority, who and what is affected, the objective trigger, when it ends and what survives. Do not amend the base text or weaken §§18–21. See the [three examples](schedule-examples.md).
 
    **确定变化。** 选择豁免、附加义务或两者并用。明确具体授权、权利人的权限、涉及的主体和对象、客观触发条件、结束时点和存续内容。不要改写许可正文或削弱第 18–21 条。参见[三类示例](schedule-examples.md)。
 
-2. **Publish Part A.** For the [output option](../schedules/output-disclosure.md), name the tool, exact release, paths and output classes. Elect **ODS-1.0 A–F together**. Supply the completed notice, full Schedule and license before use, including in source, binary and contractor deliveries. Keep them together downstream. Do not silently change a URL’s contents. A different version requires a new election and, for changed promises, fresh assent (§14).
+2. **Publish Part A.** Name the affected releases and attach the completed notice, exact Schedule and license before the relevant act. Pass them on together, including in source, binary and contractor deliveries. Changes require a new prospective election; changed promises also require fresh assent (§14).
 
-   **公开 A 部分。** 选用[产物附约](../schedules/output-disclosure.md)时，列明工具、确切版本、路径与产物类别，**完整选用 ODS-1.0 A–F 项**。使用前提供填妥的声明、附约全文及许可证，覆盖源码、二进制包和委托交付，并由下游一并保留。不能悄悄替换链接内容。变更版本须重新选用；承诺有变的还须重新取得同意（第 14 条）。
+   **公开 A 部分。** 指明适用的发行版本，在相关行为发生前随附填妥的声明、固定版本的附约和许可证。交付源码、二进制包或向承包方交付时须一并传递。变更须重新选用并仅向将来生效；承诺有变的还须重新取得同意（第 14 条）。
 
-3. **Obtain Part B where needed.** Before enabling a tool for ODS-covered acts, show all texts and explain the consequences, especially disclosure of internal work unrelated to the breach and new obligations after automatic termination. Obtain separate authorized signatures or express, unselected-by-default assent. Keep authority, parties, versions, exact screens, questions, replies and time-stamped evidence privately. A CI token, a download, §19(b) acceptance and §21(c) opt-in are not substitutes. Without agreement, do not rely on the conditional permissions in ODS A or presume an independent-output promise.
+3. **Use Part B only for contractual promises.** Present all texts, explain material consequences and obtain separate, valid assent before the affected act. Keep the exact versions, signatory authority, responses and timestamps privately. Section 19(b) acceptance and §21(c) opt-in cannot replace this step. See [what to verify with counsel](research/additional-terms.md).
 
-   **需要订约时取得 B 部分。** 开放适用 ODS 的工具操作前，展示全部文本并说明后果，尤其是与具体违规无关的内部成果也须公开、自动终止后仍会新增义务。取得有权代表另行签署或默认未选中的主动确认。非公开保存权限、双方身份、版本、实际展示页面、问答与带时间的凭据。CI 令牌、下载、第 19(b) 条的接受和第 21(c) 条的主动同意都不能替代。未订约的，不得依赖 ODS A 项的附条件权限，也不能推定存在公开独立产物的承诺。
-
-4. **Map each output.** Record the entity, tool version, job or order, generation timestamp and zone, output, complete §1 source and release location. Secure contractor delivery rights in advance. Match each generation against the actual violation period, not a discovery or notice date. Stop unauthorized runs immediately; even a later unauthorized run triggers the agreed duty. Do not run the tool again under the narrow §8 permission.
-
-   **逐项对应产物。** 记录实体、工具版本、任务或委托单、生成时间及时区、产物、完整的第 1 条对应源材料及公开地址。事先落实承包方交付权限。按实际违规期间逐项匹配，不按发现或通知日期。立即停止未经授权的任务；失权后违规生成仍触发约定义务。不得借第 8 条有限许可再次运行工具。
-
-5. **Release and verify.** ODS D requires immediate, free public access, not a 30-day publication window. Check the download as an anonymous recipient and verify the sources against the exact build. Publish what is lawful now, identify gaps without revealing secrets and seek clearance (§12). Keep releases available after recovery. Before adoption, have counsel review [authority, proportionality, privacy, survival and remedies](research/additional-terms.md).
-
-   **公开并核验。** ODS D 项要求立即免费公开，不设 30 日发布期。以匿名接收方身份检查下载，按实际构建核对源材料。立即公开合法部分，在不泄密的前提下说明缺口并寻求授权（第 12 条）。恢复后继续提供下载。采用前请律师核验[权限、比例性、隐私、存续和救济](research/additional-terms.md)。
+   **仅在涉及合同承诺时使用 B 部分。** 在相关行为发生前展示全部文本，说明重大后果，另行取得有效同意。非公开保存确切版本、签署权限、答复及时间戳。第 19(b) 条的接受及第 21(c) 条的主动同意不能代替这一步。参见[律师核验事项](research/additional-terms.md)。
 
 ## 1. Clear the inputs / 核实输入材料的权利
 
@@ -95,9 +87,9 @@ Show the full license before transfer. Highlight group exclusion, publication ev
 
 **供律师调整的确认书示例。** 应附实际交付清单和被接受的许可全文。此确认书不用于限制公众获取模型包。
 
-> I am authorized to act for **[legal entity and registration jurisdiction]**. For **[materials and revisions]** supplied by **[provider]** to **[recipient]**, I accept the attached NCRL 1.0 — Draft 5 on behalf of that entity. We have reviewed the participating entities and control relationships against §18. We understand that exclusion affects all affiliates, that internal training counts, and that noncompliance can terminate permission. We undertake to satisfy §§19–21 for training under this grant, including timely public release and continued availability. We will not proceed under this grant if we cannot meet these duties.
+> I am authorized to act for **[legal entity and registration jurisdiction]**. For **[materials and revisions]** supplied by **[provider]** to **[recipient]**, I accept the attached NCRL 1.0 — Draft 6 on behalf of that entity. We have reviewed the participating entities and control relationships against §18. We understand that exclusion affects all affiliates, that internal training counts, and that noncompliance can terminate permission. We undertake to satisfy §§19–21 for training under this grant, including timely public release and continued availability. We will not proceed under this grant if we cannot meet these duties.
 >
-> 本人获 **[实体全称及注册地]** 授权。对于 **[交付方]** 向 **[接收方]** 交付的 **[材料及版本]**，本人代表该实体接受所附 NCRL 1.0 第 5 号草案。我们已按第 18 条核对参与主体及控制关系，了解排除及于全部关联实体、内部训练也触发公开义务，且不合规可能导致授权终止。我们承诺对依本授权开展的训练履行第 19–21 条，包括及时公开并持续提供下载。若无法履行，我们不会依据本授权开展该活动。
+> 本人获 **[实体全称及注册地]** 授权。对于 **[交付方]** 向 **[接收方]** 交付的 **[材料及版本]**，本人代表该实体接受所附 NCRL 1.0 第 6 号草案。我们已按第 18 条核对参与主体及控制关系，了解排除及于全部关联实体、内部训练也触发公开义务，且不合规可能导致授权终止。我们承诺对依本授权开展的训练履行第 19–21 条，包括及时公开并持续提供下载。若无法履行，我们不会依据本授权开展该活动。
 >
 > **Signatory, capacity, signature, date and time zone / 签署人、权限依据、签名、日期时间及时区：** __________
 
@@ -111,9 +103,9 @@ Present the following separately, **off by default**, before collecting training
 
 下列选项须在收集训练输入前**单独展示、默认关闭**。拒绝不影响原有非训练服务。未选中、范围不完整或授权权限不足，均不得依 NCRL 再利用。
 
-> ☐ I authorize **[provider and named recipients, including affiliates]** to reuse **[identified material and revisions under my authority]** for **[training purpose, model or family]** from **[start]** to **[end]**, subject to NCRL 1.0 — Draft 5. I can withdraw at **[control]**. This does not waive publication duties.
+> ☐ I authorize **[provider and named recipients, including affiliates]** to reuse **[identified material and revisions under my authority]** for **[training purpose, model or family]** from **[start]** to **[end]**, subject to NCRL 1.0 — Draft 6. I can withdraw at **[control]**. This does not waive publication duties.
 >
-> ☐ 我同意 **[提供方及列明的接收方，含关联实体]** 于 **[开始日期]** 至 **[结束日期]** 依据 NCRL 1.0 第 5 号草案，将 **[我有权许可的材料及版本]** 再用于 **[训练目的、模型或模型家族]**。我可通过 **[入口]** 撤回。此选择不免除公开义务。
+> ☐ 我同意 **[提供方及列明的接收方，含关联实体]** 于 **[开始日期]** 至 **[结束日期]** 依据 NCRL 1.0 第 6 号草案，将 **[我有权许可的材料及版本]** 再用于 **[训练目的、模型或模型家族]**。我可通过 **[入口]** 撤回。此选择不免除公开义务。
 
 Record one decision per scope and authorized party, with the terms shown, authority and timestamp. Use one language version of the same control. Obtain a new choice before expanding scope. Make withdrawal as easy as opting in, stop further reuse including retained copies, and promptly notify recipients to stop too. Retain evidence securely and provide relevant proof on reasonable request by the affected licensor.
 

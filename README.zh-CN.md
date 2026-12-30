@@ -1,6 +1,6 @@
 # 反攫取互惠许可证（NCRL）
 
-[English](README.md) · **简体中文** · 1.0 — 第 5 号草案
+[English](README.md) · **简体中文** · 1.0 — 第 6 号草案
 
 > 取之于众，必还于众。<br>
 > What you take from the commons, you must give back to the commons.
@@ -19,14 +19,12 @@ NCRL（No-Capture Reciprocal License）是从 AGPLv3 派生的独立许可草案
 
 ## 项目能自行选用条件性条款吗？
 
-**可以，默认不启用任何附约。** 权利人可按第 7 条选择条件性豁免、条件性附加义务或两者并用。未选用时，普通输出仍按第 0 条处理：不能仅因使用某个工具就把产物纳入 NCRL。产物内的受保护材料和训练规则须另行判断。
+**可以，默认不启用任何附约。** 权利人可按第 7 条选择条件性豁免、条件性附加义务或两者并用。例如，可对隔离测试服务器豁免网络源码提供义务，或要求在分发的源码包中标明版本。
 
-1. 填写[选用声明](schedules/election.md)，指明组件、版本、行为、范围和触发条件。将声明和固定版本的附约与未经修改的[许可正文](LICENSE)一并交付。下游分发时须完整保留。
-2. 涉及合同承诺的，在相关行为发生**之前**另行取得有效同意并留证（第 9 条）。发布声明不等于对方同意，使用工具也不会转移著作权。
+1. 填写[选用声明](schedules/election.md)，指明组件、版本、行为、范围和触发条件。将声明和固定版本的附约与[许可正文](LICENSE)一并交付。下游分发时须完整保留。
+2. 涉及合同承诺的，在相关行为发生前另行取得有效同意并留证（第 9 条）。发布声明不等于对方同意。
 
-可选的[产物公开附约（ODS-1.0）](schedules/output-disclosure.md)允许合规用户自行许可指定产物，无须仅因使用工具而公开源码。受约束实体违反 NCRL 时，须立即免费公开违规期内生成的每项范围内产物及完整对应源码，将其有权许可的部分按同一草案授权。即使是内部、自动化或委托构建，与违规无关且不含工具代码，也适用。期间从实际违规开始，至停止违规、完成补救且权利与资格均恢复为止。不追溯此前合规产物，恢复也不免除既有义务。
-
-[编译器及非产物示例](docs/schedule-examples.md) · [实施指南](docs/implementation.md) · [可执行性与律师核验](docs/research/additional-terms.md)
+[附约示例](docs/schedule-examples.md) · [实施指南](docs/implementation.md) · [可执行性与律师核验](docs/research/additional-terms.md)
 
 ## 谁能获得授权？
 
@@ -39,7 +37,7 @@ NCRL（No-Capture Reciprocal License）是从 AGPLv3 派生的独立许可草案
 
 母公司、子公司、受共同控制或协议控制的实体同时失去对新旧副本的授权。新增关联实体自加入时即被排除。继续经营触发排除之业务的承继方及其集团也被排除。分拆不能恢复资格。独立承包方仅就代集团行事的行为受限。集团排除决定获许可资格，本身不意味着连带责任。
 
-**平台和全部关联实体须立即停用。** 无须等待通知，没有宽限期，也不得临时恢复运营。第 8 条仅保留履行公开和通知义务所严格必需的权限，包括失权后新产生的义务。
+**平台和全部关联实体须立即停用。** 无须等待通知，没有宽限期，也不得临时恢复运营。第 8 条仅保留履行公开和通知义务所严格必需的权限。
 
 30 日从**全集团完成整改且公众可核验**时起算，不能从停用时起算。再次触发排除或核验状态中断，计时归零。连续满 30 日后，因该行为失去的授权才恢复（第 18(f) 条）。[两个 30 日如何计算](docs/research/safe-harbors.md)
 
@@ -69,8 +67,8 @@ NCRL（No-Capture Reciprocal License）是从 AGPLv3 派生的独立许可草案
 
 ```text
 Copyright (c) <year> <rights holder>
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.5
-Licensed under NCRL 1.0 — Draft 5. See LICENSE, especially sections 7–10 and 18–21.
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.6
+Licensed under NCRL 1.0 — Draft 6. See LICENSE, especially sections 7–10 and 18–21.
 No platform training permission by default. See LICENSE section 21.
 Text and data mining rights reserved, subject to LICENSE and applicable law.
 ```

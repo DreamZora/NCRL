@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 5
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.5
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 6
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.6
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–21 are integral to every grant.
@@ -28,10 +28,7 @@ Material unless it contains protected parts of Covered Material. Special
 rules for producing training inputs apply under section 19.
 
 A Conditional Schedule is an optional set of terms expressly elected
-under section 7(b). No Schedule applies by default. Without an applicable
-election the ordinary output rule above stands. A Schedule may address
-outputs or other subjects. It does not make independent work Covered
-Material or transfer copyright merely because a tool was used.
+under section 7(b). No Schedule applies by default.
 
 You are the person or entity exercising rights. Eligibility requires
 that you are not excluded under section 18 and that your rights have
@@ -73,9 +70,8 @@ starting with collection, are subject to section 21(f).
 
 An applicable Schedule may vary defaults as authorized by section 7.
 Its license conditions govern only specified acts requiring the
-electing licensor's permission. Separate promises, including
-promises concerning private or independent work, require section 9
-assent and are not implied by this grant.
+electing licensor's permission. Separate contractual promises require
+section 9 assent and are not implied by this grant.
 
 Otherwise you may run and change Covered Material privately without
 publishing it. Apart from ordinary use of a service under section
@@ -174,8 +170,7 @@ text of each Schedule. Identify:
 
   (1) the electing holders, the Work or component, its exact versions,
       this NCRL version and the Schedule's title and version;
-  (2) the parties, acts and subject matter in scope, including the
-      tools, tool versions and output classes for any output rule;
+  (2) the parties, acts and subject matter in scope and any exclusions;
   (3) objective triggers, effective date, start and end of each
       effect, exceptions, deadlines, cure and surviving duties; and
   (4) the specific NCRL provisions varied, what is granted or required,
@@ -196,11 +191,7 @@ or independent rights under section 2, override sections 7–10, 12,
 14, 17 or 18–21, or weaken eligibility, training reciprocity, public
 model access or independent user protection. No Schedule may reach
 works outside the designated scope or impose promises on nonparties.
-A Schedule may, for example, pair a compliant-use exception with
-an agreed duty to publish every specified tool output made during
-a violation period, even if unrelated to the particular violation.
-The link is use of the designated tool to generate that output.
-Otherwise NCRL controls.
+In any conflict beyond the authorized scope, NCRL controls.
 
 (d) Preservation. Within these limits an elected Schedule, including
 any paired exception and obligation, is expressly authorized, not a
@@ -233,21 +224,17 @@ within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
 Termination, exclusion and restoration do not discharge accrued
-publication duties. An enforceable Schedule agreement may expressly
-continue after termination or exclusion and impose new duties when
-specified acts occur during that period, even without permission.
-Late discovery does not postpone a trigger. Such duties survive
-restoration as agreed. A broken contractual promise alone is not
-automatically a breach of a license condition.
+publication duties. A separate agreement governs the survival of
+contractual obligations within section 7's limits. Breach of a
+contractual promise alone is not automatically a breach of a
+license condition.
 
 During termination or exclusion the sole permission retained is to
 do what is strictly necessary to complete, correct and maintain
-required releases, Corresponding Source, source offers and notices,
-including for duties triggered after loss of rights. This permits
-copying and public delivery necessary for compliance, not further
-generation or use of the tool. It does not permit continued ordinary
-operations, including collection, hosting, inference, training or
-deployment. Restoration is prospective and does not settle past claims.
+required releases, Corresponding Source, source offers and notices.
+It does not permit continued ordinary operations such as collection,
+hosting, inference, training or deployment. Restoration is prospective
+and does not settle past claims.
 Compliant, eligible recipients keep their own grants. A platform's
 breach does not terminate an independent user's rights. No cure or
 notice is required of the user for conduct protected by section 21(d).
@@ -288,8 +275,7 @@ rights to an excluded party.
 Section 7 expressly authorizes the applicable Schedule as part of
 the specified grant. The recipient takes that grant subject to its
 license conditions. Transmitting a Schedule does not bind recipients
-to another's contract or impose it on independent outputs they receive.
-Each party's own contractual assent is governed by section 9.
+to another's contract. Section 9 governs each party's assent.
 
 Outside section 7, do not restrict NCRL rights further, including through
 royalties, conflicting contracts or patent claims against authorized
@@ -504,11 +490,9 @@ terminated for that conduct return automatically and prospectively.
 Any separately terminated rights remain unavailable until reinstated
 under section 8.
 
-No Schedule grants a grace period or shortens these requirements.
-Where an agreed duty runs until restoration, mere cessation, a
-promise to cure or recovery of only some rights does not end it.
-The 30 days are not a grace period for continued use. No list,
-announcement or individual designation is needed to apply this section.
+The 30 days are not a grace period for continued use. No Schedule may
+grant one or shorten these requirements. No list, announcement or
+individual designation is needed to apply this section.
 
 19. Training reciprocity
 

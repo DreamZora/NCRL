@@ -1,20 +1,20 @@
 # NCRL 演进记录 / Design history
 
+## 2026-12-30 · NCRL 1.0 Draft 6 / 草案 6
+
+[Current license / 现行草案](LICENSE) · [中文参考译本](LICENSE.zh-CN.md) · `LicenseRef-NCRL-1.0-draft.6`
+
+**Conditional Schedules remain optional.** Use the [election form](schedules/election.md) for an exception, an additional duty or both. [Examples](docs/schedule-examples.md) cover isolated testing and release identification. Existing grants do not automatically change (§14); review any earlier separate agreement on its own terms.
+
+**保留可选附约。** 权利人仍可通过[选用声明](schedules/election.md)选择条件性豁免、附加义务或两者并用。[示例](docs/schedule-examples.md)涵盖隔离测试与发行版标识。旧授权不自动变更（第 14 条），此前另签的协议须按其自身条款处理。
+
 ## 2026-12-30 · NCRL 1.0 Draft 5 / 草案 5
 
-[Current license / 现行草案](LICENSE) · [中文参考译本](LICENSE.zh-CN.md)
+[Draft 5 archive / 草案 5 存档](versions/NCRL-1.0-draft.5/LICENSE) · [中文存档](versions/NCRL-1.0-draft.5/LICENSE.zh-CN.md) · `LicenseRef-NCRL-1.0-draft.5`
 
-**Optional Conditional Schedules.** Draft 4 allowed ordinary additional permissions to be removed and unapproved restrictions to be ignored. That would let a recipient separate a tool exception from its intended reciprocal obligation. Draft 5 §§0, 2, 7 and 10 allow holders to elect a conditional exception, an additional duty or both. A valid election travels intact with the specified material. Without one, ordinary output rules are unchanged.
+Draft 5 introduced optional Conditional Schedules and distinguished the holder’s election from the recipient’s contractual assent (§§7–10). Its optional Output Disclosure Schedule (ODS) was removed in Draft 6.
 
-**可选条件性附约。** 草案 4 允许移除普通额外许可、忽略未获授权的限制，工具豁免与配套义务可能因此分离。草案 5 第 0、2、7、10 条允许权利人选用条件性豁免、附加义务或两者并用。有效选用的条款须完整随指定材料传递。未选用时普通输出规则不变。
-
-**Two decisions.** A holder’s [election](schedules/election.md) does not establish a user’s contractual assent (§9). The optional [ODS-1.0](schedules/output-disclosure.md) pairs compliant output freedom with an immediate publication promise for violation-period outputs. Sections 8, 12, 18 and 21 address new duties after termination, limits on disclosure, group eligibility and independent users. No grace period or permission to continue generation was added. [Examples](docs/schedule-examples.md) · [Legal risks](docs/research/additional-terms.md)
-
-**两项决定。** 权利人[选用](schedules/election.md)不代表用户已同意合同（第 9 条）。可选的 [ODS-1.0](schedules/output-disclosure.md)将合规产物自由许可与违规期产物立即公开承诺配套。第 8、12、18、21 条协调终止后的新增义务、披露界限、集团资格与独立用户保护。没有新增宽限期或继续生成的权限。[示例](docs/schedule-examples.md) · [法律风险](docs/research/additional-terms.md)
-
-**Adoption:** `LicenseRef-NCRL-1.0-draft.5`. Obtain authority to move to Draft 5; §14 prevents automatic upgrades and retroactive elections. Record the Schedule and its version separately.
-
-**采用标识：** `LicenseRef-NCRL-1.0-draft.5`。须取得切换到草案 5 的权限；第 14 条不允许自动升级或追溯选用。另行记录附约和版本。
+草案 5 引入可选的条件性附约，区分权利人选用与接收方同意合同（第 7–10 条）。草案 6 已移除当时提供的产物公开附约（ODS）。
 
 ## 2026-12-30 · DGPL → NCRL · 1.0 Draft 4 / 草案 4
 

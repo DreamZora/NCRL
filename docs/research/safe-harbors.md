@@ -1,6 +1,6 @@
 # Does a 30-day cure keep the license alive? / 30 日内补救，授权就不中断吗？
 
-2026-12-29 · [NCRL 1.0 — Draft 5, §§8, 18, 21](../../LICENSE) · [Platform defaults / 平台默认授权](platforms.md)
+2026-12-29 · [NCRL 1.0 — Draft 6, §§8, 18, 21](../../LICENSE) · [Platform defaults / 平台默认授权](platforms.md)
 
 **No. Protect independent users from the outset; do not give a platform 30 more days to train.** MITNC-1.1 distinguishes conduct that never triggers exclusion from two ways to regain rights. Neither cure rule keeps the original grant running throughout a violation.
 
@@ -40,9 +40,9 @@ We compared the operative clauses by asking who is protected, when rights stop, 
 
 **保护用户，单独审查平台。** 按 [NCRL 第 18 条和第 21(d) 条][ncrl]，独立用户正常使用服务，不会仅因所选平台默认开启训练而违约，用户无须补救。平台自行再利用材料则另行判断。第 18(c) 条仅限定第 18(b)(1) 项，不豁免默认训练或逾期公开。集团须按第 18(f) 条连续维持 30 日整改状态才可恢复资格。单个账户退出或依第 8 条恢复个体授权均不缩短该期限。
 
-**Platform example.** Under [§§8 and 18(b)(4), (d), (f)][ncrl], a platform’s improper retention of service copies triggers immediate group exclusion even without training. Stopping intake on day 0 does not start the clock. If full correction first becomes publicly verifiable on day 8, rights lost for that conduct can return on day 38. If verification lapses on day 20 and resumes on day 23, the earliest return moves to day 53. No affiliate may resume separately. The limited §8 permission covers only what is strictly necessary for required disclosure and notices, including new duties under a surviving §7 agreement. It does not authorize another build.
+**Platform example.** Under [§§8 and 18(b)(4), (d), (f)][ncrl], a platform’s improper retention of service copies triggers immediate group exclusion even without training. Stopping intake on day 0 does not start the clock. If full correction first becomes publicly verifiable on day 8, rights lost for that conduct can return on day 38. If verification lapses on day 20 and resumes on day 23, the earliest return moves to day 53. No affiliate may resume separately. The limited §8 permission covers only what is strictly necessary for required disclosure and notices. It does not authorize continued operation.
 
-**平台示例。** 按[第 8 条及第 18(b)(4)、(d)、(f) 条][ncrl]，平台违规留存服务副本，即使没有训练，也立即触发集团排除。第 0 天停止收集并不启动计时。若全组在第 8 天完成整改且首次可由公众核验，因该行为失去的权利最早在第 38 天恢复。若第 20 天核验中断，第 23 天才恢复可核验状态，最早恢复日就变为第 53 天。任何关联实体均不能单独提前恢复。第 8 条仅保留履行公开和通知义务所严格必需的权限，含第 7 条存续协议下新产生的义务，不允许重新构建。
+**平台示例。** 按[第 8 条及第 18(b)(4)、(d)、(f) 条][ncrl]，平台违规留存服务副本，即使没有训练，也立即触发集团排除。第 0 天停止收集并不启动计时。若全组在第 8 天完成整改且首次可由公众核验，因该行为失去的权利最早在第 38 天恢复。若第 20 天核验中断，第 23 天才恢复可核验状态，最早恢复日就变为第 53 天。任何关联实体均不能单独提前恢复。第 8 条仅保留履行公开和通知义务所严格必需的权限，不允许继续运营。
 
 [mit]: https://raw.githubusercontent.com/the-shop/mitnc/8dea197056e82416279401cd7223d6ff8ad0f198/LICENSE
 [agpl]: https://spdx.org/licenses/AGPL-3.0-only.html

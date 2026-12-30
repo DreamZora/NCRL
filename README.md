@@ -1,6 +1,6 @@
 # No-Capture Reciprocal License (NCRL)
 
-**English** · [简体中文](README.zh-CN.md) · 1.0 — Draft 5
+**English** · [简体中文](README.zh-CN.md) · 1.0 — Draft 6
 
 > What you take from the commons, you must give back to the commons.<br>
 > 取之于众，必还于众。
@@ -19,14 +19,12 @@ This protects your choice of tool. Your own redistribution, network service, tra
 
 ## Can a project set conditional terms?
 
-**Yes. No Schedule applies by default.** A rights holder may elect a conditional exception, an additional obligation or both under §7. Without an election, §0 still governs ordinary output: using a tool does not by itself put the result under NCRL. Check for protected material in the result and apply the training rules independently.
+**Yes. No Schedule applies by default.** Under §7, rights holders can elect a conditional exception, an additional obligation or both. For example, a project can waive the network source offer for an isolated test server or require a version notice in distributed source packages.
 
-1. Complete the [election notice](schedules/election.md) for the specific component, versions, acts, scope and triggers. Include it and the fixed Schedule alongside the unmodified [license](LICENSE). Downstream distributors must preserve both.
-2. For contractual promises, obtain and record separate, valid assent **before** the affected acts (§9). Publishing a notice is not assent, and using a tool does not transfer copyright.
+1. Complete the [election notice](schedules/election.md) for the component, versions, acts, scope and triggers. Distribute the notice and fixed Schedule with the [license](LICENSE). Downstream distributors must preserve both.
+2. For contractual promises, obtain and record separate, valid assent before the affected acts (§9). A published notice alone is not assent.
 
-The optional [Output Disclosure Schedule (ODS-1.0)](schedules/output-disclosure.md) lets compliant users license specified outputs as they choose without releasing source merely for using the tool. A bound entity that violates NCRL must immediately publish each in-scope output generated during the violation period and its complete Corresponding Source, free of charge, licensing everything it can under this same draft. This includes private, automated and commissioned builds unrelated to the breach, even without tool code. The period runs from the actual violation until cessation, full cure and restoration of both rights and eligibility. Earlier compliant outputs are untouched; recovery does not erase accrued duties.
-
-[Compiler and non-output examples](docs/schedule-examples.md) · [Implementation](docs/implementation.md) · [Enforceability and legal review](docs/research/additional-terms.md)
+[Schedule examples](docs/schedule-examples.md) · [Implementation](docs/implementation.md) · [Enforceability and legal review](docs/research/additional-terms.md)
 
 ## Who is eligible?
 
@@ -39,7 +37,7 @@ Section 18 tests conduct across a group, without naming companies. Any one of fo
 
 Parents, subsidiaries and entities under common or contractual control lose permission for existing and future copies together. New affiliates are excluded upon joining. Successors continuing the triggering business and their groups are also excluded. A spin-off does not restore eligibility. Independent contractors are affected only for acts on the group’s behalf. Exclusion determines eligibility, not joint liability.
 
-**The platform and every affiliate must stop using the material under NCRL immediately.** No notice is required. There is no grace period or provisional reinstatement. Only acts strictly necessary for disclosure and notices remain permitted, including for duties arising after termination (§8).
+**The platform and every affiliate must stop using the material under NCRL immediately.** No notice is required. There is no grace period or provisional reinstatement. Only acts strictly necessary for required disclosure and notices remain permitted (§8).
 
 The 30 days start **after full correction is publicly verifiable across the group**, not when the breach stops. A new trigger or interruption resets the count. Rights lost for that conduct return only after 30 uninterrupted days (§18(f)). [How the two 30-day periods work](docs/research/safe-harbors.md)
 
@@ -69,8 +67,8 @@ Use NCRL only for material you have the right to license. Copy [LICENSE](LICENSE
 
 ```text
 Copyright (c) <year> <rights holder>
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.5
-Licensed under NCRL 1.0 — Draft 5. See LICENSE, especially sections 7–10 and 18–21.
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.6
+Licensed under NCRL 1.0 — Draft 6. See LICENSE, especially sections 7–10 and 18–21.
 No platform training permission by default. See LICENSE section 21.
 Text and data mining rights reserved, subject to LICENSE and applicable law.
 ```
