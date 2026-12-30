@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 10
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.10
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 11
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.11
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–22 are integral to every grant.
@@ -44,9 +44,10 @@ ownership, grant rights in user content or require its publication.
 A Conditional Schedule is an optional set of terms expressly elected
 under section 7(b). No Schedule applies by default.
 
-You are the person or entity exercising rights. Eligibility requires
-that you are not excluded under section 18 and that your rights have
-not been terminated under section 8 without reinstatement.
+You are the person or entity exercising rights. Eligibility for a
+given Work requires that you are not excluded under section 18 and
+that your rights in that Work have not been terminated under
+section 8 without reinstatement.
 
 1. Corresponding Source
 
@@ -95,8 +96,9 @@ Contractual promises require distinct assent under section 9(b) and
 are not implied by this grant.
 
 Subject to these conditions, you may run and change Covered Material
-privately without publication. Internal Productive Use of a
-Modification remains subject to section 22.
+privately without publication. Internal research and testing alone
+do not trigger section 22. For operational use, see section 22 and
+the limited exception in section 7(e).
 
 Apart from ordinary use under section 21(d), you may furnish Covered
 Material to eligible contractors solely to work for you under your
@@ -219,8 +221,9 @@ granted for compliant acts are not withdrawn retroactively.
 the identified default; a valid additional obligation supplements it.
 Neither may alter another holder's rights, displace applicable law
 or independent rights under section 2, override sections 7–10, 12,
-14, 17 or 18–22, or weaken eligibility, training reciprocity, public
-access under sections 20 and 22 or independent user protection.
+14, 17 or 18–21, or weaken eligibility, training reciprocity, public
+model access or independent user protection. Section 22 may be
+varied only as expressly allowed in (e).
 No Schedule may reach works outside the designated scope or impose
 promises on nonparties. In any conflict beyond the authorized scope,
 NCRL controls.
@@ -234,23 +237,46 @@ that contain it. Do not strip, disregard, replace or selectively
 retain its terms. This does not extend its stated scope or substitute
 for assent. Sections 18–22 remain integral and nonremovable.
 
+(e) Limited internal exception. Publication under section 22 may be
+waived only if all necessary rights holders expressly elect a Schedule
+under (b). The waiver is limited to specified versions used solely
+in the licensee's own internal operations under section 22(a)(1).
+It cannot cover external commercial services, volume production or
+final delivery under section 22(a)(2) or (3).
+
+Specify the eligible users, operations, conditions and duration in
+the Schedule. Contractors qualify only if expressly included and
+acting solely for those internal operations under section 2.
+This exception cannot cancel accrued duties or waive other sections,
+including sections 4–6, 13 and 18–21. Publish under section 22(d)
+before the first non-exempt Productive Use, including continued use
+after the exception ends.
+
 8. Termination and restoration
 
-Exceeding this grant or failing a condition immediately ends your
-rights under this license, including patent rights, without notice.
-Stop all acts relying on those rights and fully remedy the violation.
-Neither notice nor a correction deadline permits continued use.
+Exceeding this grant or failing a license condition immediately ends
+the breaching party's NCRL rights, including patent rights, in the
+affected Work and its Modifications. Stop all acts relying on those
+rights and fully remedy the violation. No notice is required and
+no correction deadline permits continued use.
 
-For a breach triggering group exclusion under section 18(b), rights
-terminated for that breach resume only when the Group requalifies
-under section 18(f). No member or affiliate may resume provisionally
+Unless section 18(b) applies, termination affects neither unrelated
+Works nor other parties. For example, an isolated inadvertent omission
+of a required notice or of source due under sections 4–6, 13 or 22
+does not by itself exclude the Group, even for a platform or affiliate.
+
+If section 18(b) applies, group exclusion takes immediate precedence
+for all Works. Rights lost for that conduct resume only when the Group
+requalifies under section 18(f). No member may resume provisionally
 or individually. Neither a first notice nor a licensor's silence
 shortens the exclusion.
 
-For other breaches, rights from each licensor resume provisionally
-only after all violations cease and are fully remedied, unless that
-licensor finally terminates them. Restoration is permanent if the
-licensor gives no reasonable notice within 60 days after cessation,
+For other breaches, no rights resume until all violations concerning
+the affected Work have stopped and been fully remedied, including
+delivery of missing notices or source. At that point, rights from
+each licensor resume provisionally unless that licensor finally
+terminates them. Subject to full cure, restoration is permanent if
+the licensor gives no reasonable notice within 60 days after cessation,
 or if this is its first notice to you under NCRL and you fully cure
 within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
@@ -263,10 +289,10 @@ agreement governs the survival of contractual obligations within
 section 7's limits. Breach of a contractual promise alone is not
 automatically a breach of a license condition.
 
-During termination or exclusion the sole permission retained is to
-do what is strictly necessary to complete, correct and maintain
-required releases, Corresponding Source, source offers and notices,
-and to isolate, remove or document affected data as required for cure
+For material subject to termination or exclusion, the sole permission
+retained is to do what is strictly necessary to complete, correct and
+maintain required releases, Corresponding Source, source offers and
+notices, and to isolate, remove or document affected data for cure
 under section 18(f). This does not authorize disclosure of private
 interactions or continued ordinary operations such as collection,
 hosting, inference, training or deployment. Restoration is prospective
@@ -405,8 +431,10 @@ that version over a network, prominently offer every such user free
 network access to its Corresponding Source throughout the interaction.
 Provide a working link in the interface or, for an API, in its responses
 or readily visible documentation. This applies even without Sharing.
-If section 22 also applies, link to the public release for that
-version. Access limited to remote users does not satisfy section 22.
+If section 22 requires public release, link to that release.
+Access limited to remote users does not satisfy section 22. A use
+outside section 22 or exempt under section 7(e) may still trigger
+this section.
 
 If you serve a model subject to section 20, identify the version
 and link to its public Model Source in the same way, modified or not.
@@ -466,8 +494,10 @@ joint ventures, shell entities and proxies regardless of legal form,
 country, brand or business line. A purchase, passive investment or
 ordinary service relationship alone does not establish control.
 
-(b) Conduct. A Group is excluded if any member, or members acting
-together or through others, engage in any of these practices:
+(b) Conduct. Group exclusion applies only if a member, or members
+acting together or through others, engage in one of the practices
+below. The same tests apply to platforms and other entities.
+Ordinary independent use under section 21(d) is not a breach.
 
   (1) A member has trained, adapted or commissioned a general-purpose
       or foundation model using publicly available third-party works,
@@ -486,12 +516,13 @@ together or through others, engage in any of these practices:
           substantially equivalent capability from the public on
           published, reasonably obtainable, nondiscriminatory terms.
 
-  (2) They miss a required release under sections 19–20 or 22, omit or
-      withdraw a required component during the access period, or evade
-      those conditions, including by deliberately concealing provenance
-      or control, splitting operations or acting through another party.
-      This ground covers every model type, including private and
-      single-purpose models, and every Modification subject to section 22.
+  (2) They miss a required model release under sections 19–20,
+      omit or withdraw any required component of the Model Source
+      during the access period, or evade those conditions. This covers
+      every model type, including private and single-purpose models.
+      An isolated, inadvertent notice error that does not impair
+      access to or use of the model and source does not by itself
+      trigger this ground. Section 8 still applies.
 
   (3) They put into effect or maintain a platform term, setting or
       practice that claims or enables Platform Reuse of third-party
@@ -502,17 +533,20 @@ together or through others, engage in any of these practices:
       asserted. This is an eligibility test, not a finding of unlawful
       training. Users do not trigger it merely by using the platform.
 
-  (4) A platform operator, a processor acting for it or any affiliate
-      of either exceeds an NCRL grant or violates any NCRL condition.
-      This applies even if the breach is unintentional or does not
-      involve training. Ordinary independent use under section 21(d)
-      is not a breach.
+  (4) They train, commission training, supply training inputs or
+      engage in Platform Reuse without the permissions, acceptance
+      or opt-ins required under sections 19–21. This includes
+      unauthorized reuse of Covered Interaction Data, whether or not
+      training has finished.
 
-  (5) They deliberately evade the authorization, segregation,
-      traceability or release requirements of sections 19–21 for
-      Covered Interaction Data, including by stripping provenance,
-      disguising training as service delivery or routing data through
-      affiliates or intermediaries. Evasion triggers exclusion even
+  (5) They deliberately or systematically evade NCRL requirements.
+      Examples include knowingly refusing to supply required source,
+      knowingly continuing unauthorized use after termination,
+      concealing control or provenance, bypassing data safeguards,
+      disguising production or training as testing, or routing acts
+      through affiliates or intermediaries to defeat an obligation.
+      A policy, coordinated scheme or repeated practice of withholding
+      required source is systematic. Evasion triggers exclusion even
       before training. Good-faith privacy protection is not evasion.
 
 (c) Limits on (b)(1) only. Disregard restrictions strictly required
@@ -567,11 +601,12 @@ default reuse for existing as well as new accounts and content, and
 stop using or supplying previously collected inputs on that basis.
 An opt-out for one account is not a group-wide correction.
 
-For (b)(5), stop the affected reuse and transfers, isolate affected
-inputs from training, notify recipients to do the same and correct
-the controls and records. Remove unauthorized training copies except
-where retention is legally required. Demonstrate correction without
-exposing private interactions or identifying users.
+For (b)(4) or (b)(5), correct the practices and controls that led
+to the violation. Where training data are affected, stop the affected
+reuse and transfers, isolate the inputs from training, notify recipients
+to do the same and correct the records. Remove unauthorized training
+copies except where retention is legally required. Demonstrate
+correction without exposing private interactions or identifying users.
 
 The 30-day period starts only when full correction across all
 affected entities is publicly verifiable. That state must last for
@@ -904,37 +939,46 @@ under (f).
 
 22. Productive Use of Modifications
 
-(a) Trigger. Before first putting each Modification to Productive
-Use, publish its complete Corresponding Source as specified below.
-This condition applies without a Schedule, even for internal, offline,
-automated or one-time use. It requires no Sharing, remote interaction,
-payment or product launch. It applies whether you made the Modification
-yourself or obtained it from someone else.
+(a) Trigger. Before the first non-exempt Productive Use of each
+Modification, publish its complete Corresponding Source under (d).
+This duty applies by default, subject only to section 7(e), whether
+you made the Modification yourself or obtained it from another.
+Productive Use begins at the earliest of these events:
 
-Productive Use means using a Modification in business or production
-operations, commercial research and development, product development
-or the provision of commercial services. This includes prototyping,
-design, testing, validation and manufacturing for those purposes,
-even if the project never reaches production.
+  (1) putting the Modification into actual use in regular business
+      operations, including internal operations;
+  (2) using it to deliver a live commercial service to others; or
+  (3) committing the Modification or a specific result it directly
+      produced to volume production or final delivery to another
+      party. Releasing a design for volume manufacture counts even
+      if the tool is never run again.
 
-(b) Boundaries. Merely making or holding a private Modification
-does not trigger this section. Personal study, non-production
-research and temporary experiments are outside it only to the extent
-they serve none of the purposes in (a). Later use of that version
-or reliance on the results of your experiment for such a purpose
-counts as Productive Use from that point. Publish that version's
-source before the change of purpose. Actual use controls, not
-labels, duration, organizational structure or location.
+(b) Development boundary. Personal study, non-production research,
+internal commercial development, feasibility studies, prototyping,
+debugging, testing and design validation alone are not Productive
+Use. Abandoned branches, intermediate builds and experiments that
+merely inform later work do not trigger this section. When the use
+changes, (a) applies only to the versions actually adopted or directly
+used to produce the adopted result, not every development revision.
 
-(c) Responsibility. If you use the Modification as described in (a)
-or direct someone to do so for you, you must ensure publication.
-This includes work through employees, affiliates, contractors and
-hosted systems. One complete release may satisfy all responsible
+Actual use controls, not formal approval or labels. Calling live
+operations a pilot, splitting production into short tests, cycling
+builds or merely repackaging an adopted result does not avoid
+publication. A single qualifying use suffices, even offline or through
+automation. The requirements of sections 4–6, 13 and 18–21 apply
+independently, including during development.
+
+(c) Responsibility. If you make or direct a Productive Use under (a),
+including later adoption of a result, you must ensure publication
+unless exempt. This includes work through employees, affiliates,
+contractors and hosted systems. Paying a contractor solely to act
+under section 2 does not by itself turn that work into an external
+commercial service. One complete release may satisfy all responsible
 parties. Merely choosing a service or receiving its results does not
 make an independent customer responsible for the provider's version.
 Section 21(d) remains in force.
 
-(d) Release. For each distinct version actually used, provide its
+(d) Release. For each version subject to publication, provide its
 complete, editable Corresponding Source under this same NCRL version,
 in accordance with sections 1, 4 and 5. Identify the version, its
 base, the changes and their dates. Include the build scripts,
@@ -946,9 +990,9 @@ insufficient.
 Provide a stable, publicly discoverable download free of charge,
 without registration, approval, extra terms or technical locks.
 Maintain access throughout Productive Use and for at least three
-years from the later of first Productive Use and complete publication
-of that version. An existing public release of the exact source
-suffices if you ensure it meets these conditions.
+years from the later of first non-exempt Productive Use and complete
+publication of that version. An existing public release of the exact
+source suffices if you ensure it meets these conditions.
 
 (e) Scope. This section does not require publication for use of the
 unmodified Work. It covers the Modification, not independent inputs,
