@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 8
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.8
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 9
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.9
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–22 are integral to every grant.
@@ -26,6 +26,20 @@ To Share is to enable another person or entity to receive a copy.
 Network interaction alone is not Sharing. Ordinary output is not Covered
 Material unless it contains protected parts of Covered Material. Special
 rules for producing training inputs apply under section 19.
+
+Covered Interaction Data means only the parts of a service interaction
+that contain Covered Material or are objectively traceable to work
+on it, including attempts to understand, change, run, test or correct
+it. It includes relevant prompts, retrieved context, responses,
+patches, agent and tool traces, diagnostics, test results, corrections,
+preferences and rewards, and signals or synthetic examples derived
+from those parts. A project name, use of a tool on unrelated data
+or mere presence in the same session, account, log or dataset
+does not establish that link.
+
+This classification identifies provenance for sections 18–21. It
+does not make a whole conversation Covered Material, transfer
+ownership, grant rights in user content or require its publication.
 
 A Conditional Schedule is an optional set of terms expressly elected
 under section 7(b). No Schedule applies by default.
@@ -66,7 +80,11 @@ permission to copy, adapt, extract or otherwise use protected material
 for training. Permission to make, copy, adapt, run or deploy a
 Modification for Productive Use is conditional on section 22.
 No private-use, service or outsourcing provision overrides these
-conditions. No platform default supplies training permission.
+conditions. Permission to process Covered Material for a service
+is conditional on keeping ordinary service processing separate from
+training and complying with sections 19–21 for any reuse of Covered
+Interaction Data. No Schedule is needed. No platform default supplies
+training permission.
 Section 21(d) protects independent users. The provider's own acts,
 starting with collection, are subject to section 21(f).
 
@@ -98,6 +116,12 @@ restricts acts lawful without this license, including fair use,
 mandatory research exceptions and use of unprotected facts or ideas.
 Section 21(e) distinguishes actual independent rights from claims
 based on platform defaults.
+
+If no act requires a licensor's permission, provenance alone creates
+no duty to publish a model. Applying these duties by contract to
+independent information or unprotected signals requires valid assent
+under section 9. This does not excuse earlier copying or processing
+that required permission.
 
 3. Technical measures
 
@@ -232,15 +256,19 @@ within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
 Stopping use, termination, exclusion and restoration do not discharge
-accrued publication or availability duties. The parties' valid
+accrued publication or availability duties. The condition in section
+19(c) on licensed service processing survives even if the resulting
+data are used for training only after rights end. The parties' valid
 agreement governs the survival of contractual obligations within
 section 7's limits. Breach of a contractual promise alone is not
 automatically a breach of a license condition.
 
 During termination or exclusion the sole permission retained is to
 do what is strictly necessary to complete, correct and maintain
-required releases, Corresponding Source, source offers and notices.
-It does not permit continued ordinary operations such as collection,
+required releases, Corresponding Source, source offers and notices,
+and to isolate, remove or document affected data as required for cure
+under section 18(f). This does not authorize disclosure of private
+interactions or continued ordinary operations such as collection,
 hosting, inference, training or deployment. Restoration is prospective
 and does not settle past claims.
 Compliant, eligible recipients keep their own grants. A platform's
@@ -258,12 +286,13 @@ under NCRL, no separate contract, signature, account or click is needed.
 NCRL's eligibility, termination and disclosure rules apply whether or
 not a separate contract is formed.
 
-(b) Contractual promises. A Schedule's contractual promises require
-valid assent to those specific promises by the electing party and
-each party to be bound, acting personally or through an authorized
-representative. Before seeking assent, prominently present the full
-license, election and Schedule, explain material terms and their
-legal consequences, and allow review and questions.
+(b) Contractual promises. Promises under a Schedule or a separate
+agreement about interaction data require valid assent to the specific
+promises by each party to be bound, acting personally or through an
+authorized representative. Before seeking assent, prominently present
+the full license, the proposed agreement and any applicable election
+and Schedule. Explain material terms and their legal consequences
+and allow review and questions.
 
 Subject to (f), assent may be shown by signature, affirmative
 electronic confirmation, an organization-wide agreement or any
@@ -479,6 +508,13 @@ together or through others, engage in any of these practices:
       involve training. Ordinary independent use under section 21(d)
       is not a breach.
 
+  (5) They deliberately evade the authorization, segregation,
+      traceability or release requirements of sections 19–21 for
+      Covered Interaction Data, including by stripping provenance,
+      disguising training as service delivery or routing data through
+      affiliates or intermediaries. Evasion triggers exclusion even
+      before training. Good-faith privacy protection is not evasion.
+
 (c) Limits on (b)(1) only. Disregard restrictions strictly required
 by law, proportionate safeguards against concrete unlawful or harmful
 acts, and consistently applied public prices, quotas or capacity queues
@@ -531,6 +567,12 @@ default reuse for existing as well as new accounts and content, and
 stop using or supplying previously collected inputs on that basis.
 An opt-out for one account is not a group-wide correction.
 
+For (b)(5), stop the affected reuse and transfers, isolate affected
+inputs from training, notify recipients to do the same and correct
+the controls and records. Remove unauthorized training copies except
+where retention is legally required. Demonstrate correction without
+exposing private interactions or identifying users.
+
 The 30-day period starts only when full correction across all
 affected entities is publicly verifiable. That state must last for
 30 consecutive days. A new trigger or interruption resets the count;
@@ -564,15 +606,28 @@ is not training. Reusing protected content from those steps or training
 inputs derived from it as a learning signal does count.
 Other conditions, including sections 13, 18 and 22, still apply.
 
+Subject to section 2, training includes fitting or updating a model
+using Covered Interaction Data, for example accepted edits, preference
+pairs derived from corrections or test outcomes used as rewards.
+Removing code, redacting identifiers, summarizing, embedding,
+relabeling, mixing or generating substitutes does not by itself break
+the chain of use. What matters is whether training actually draws a
+learning signal from the covered portions.
+
 (b) Chain of use. Keep the origin, version, supplied rights information
 and processing history with training inputs or in a linked manifest
-throughout conversion and ingestion. When supplying intermediate
-datasets, synthetic examples, features or teacher outputs prepared
-from Covered Material for such training, pass on the record and these
-terms and license your rights in those materials under NCRL. Before
-directed delivery of Covered Material or such intermediates for
-training, including to a contractor, obtain express acceptance of this
-license, highlighting sections 18–22. Document the accepting party,
+throughout conversion and ingestion. For Covered Interaction Data,
+use the privacy-preserving records in section 21(g). When supplying
+intermediate datasets, synthetic examples, features or teacher outputs
+prepared from Covered Material or Covered Interaction Data for such
+training, pass on the necessary provenance, restrictions and these
+terms and license your rights in those intermediates under NCRL.
+This does not authorize sharing private interactions or third-party data.
+
+Before directed delivery of Covered Material, Covered Interaction
+Data subject to this section or such intermediates for training,
+including to a contractor, obtain express acceptance of this license,
+highlighting sections 18–22. Document the accepting party,
 authority, version and date. Public release under section 20 requires
 the notices and manifest, not an acceptance gate. Do not route training
 through a party that cannot comply.
@@ -586,6 +641,16 @@ compress or distill the model, or use it to generate inputs for
 another training run under this grant. It does not reach an unrelated
 model just because it shares a platform or an independently obtained
 base. An independent base is not relicensed by this provision.
+
+If you rely on NCRL to process Covered Material as a provider or
+processor, you must release under section 20 each model actually
+trained or updated by you or on your behalf using the resulting
+Covered Interaction Data. Subject to section 2, this is a condition
+of the original processing and extends to the further results
+described above. Failure to obtain the required opt-in does not
+waive this condition. Publication does not retroactively authorize
+training. Collection, storage or answering a request alone does not
+require release of the model that handled it.
 
 Before starting, secure the necessary publication rights and assess
 privacy risks in both the source package and the resulting weights.
@@ -608,16 +673,16 @@ to run, study, modify, retrain and redistribute the actual model:
       settings, hyperparameters, available seeds and necessary
       checkpoints, and a description of the hardware and computation
       needed to repeat the process;
-  (3) the input manifest, all lawfully redistributable training data
-      and, for data you cannot redistribute, a description of sources,
+  (3) subject to (d), the input manifest, all lawfully redistributable
+      training data and, for restricted inputs, a description of sources,
       scale, composition, selection, labeling, filtering, processing
       and lawful access or substitutes sufficient to build a
       substantially equivalent dataset without revealing private data.
       Use a public manifest that protects personal and confidential
       information without omitting required provenance;
-  (4) the model version, the covered projects and revisions used,
-      changes, notices, this license and instructions for obtaining
-      and verifying the components.
+  (4) subject to (d), the model version, the covered projects and
+      revisions used, changes, notices, this license and instructions
+      for obtaining and verifying the components.
 
 Publish your portions under this version of NCRL. Independent components
 retain their own compatible terms. Exact, freely downloadable versions
@@ -646,6 +711,21 @@ by you. Identify the download with every distributed model and under
 section 13. You may use an independent archive but remain responsible
 for availability. Public access is not a license for excluded parties.
 
+(d) Private interactions. Permission to train is not permission to
+disclose. No user must publish a private conversation under NCRL.
+Exclude private exchanges, personal identifiers, credentials, trade
+secrets and confidential material from public datasets, manifests
+and evidence. For restricted inputs, satisfy (a)(3) with safe aggregate
+descriptions and lawful substitutes. Where naming a project or
+revision under (a)(4) would reveal protected information, use a
+non-identifying reference linked to the restricted records in section
+21(g). Preserve required notices without exposing private interactions.
+
+This protection does not excuse withholding required model weights
+or code. If you cannot release the required model and source without
+unlawful disclosure or exposure of private interactions, do not use
+those inputs for training under NCRL. Sections 12 and 19(c) apply.
+
 21. Platforms — user protection and provider duties
 
 (a) Scope. A platform is any service that receives, hosts, transmits
@@ -653,10 +733,11 @@ or processes content for others, including repositories, clouds,
 collaboration tools, social networks, assistants, APIs and plugins.
 Platform Reuse means collecting, retaining, transforming, supplying
 or using content for training by or for a provider, its Group or
-another party in connection with the service. It includes public
-and private content, prompts, outputs, logs and intermediates derived
-from them. Routing through a mirror, affiliate, broker or contractor
-does not change the origin of a service copy.
+another party in connection with the service. It includes reuse of
+Covered Interaction Data, public and private content, prompts,
+outputs, logs and intermediates derived from them. Routing through
+a mirror, affiliate, broker or contractor does not change the
+origin of a service copy.
 
 Providing the requested service without repurposing content is not
 Platform Reuse. This includes hosting, indexing for retrieval,
@@ -676,14 +757,23 @@ bundled service-improvement language and unilateral changes do not
 constitute that choice. None creates, expands or replaces permission
 under NCRL, waives a mining reservation or excuses publication.
 
-(c) Prior opt-in. NCRL permits Platform Reuse of Covered Material
-or section 19(b) intermediates only if, before collection for that
-purpose, the provider obtains a voluntary, separate, affirmative
+(c) Prior opt-in. NCRL permits Platform Reuse of Covered Material,
+Covered Interaction Data or section 19(b) intermediates only if,
+before collection for that purpose or repurposing a service copy,
+the provider obtains a voluntary, separate, affirmative
 opt-in from the rights holders or authorized representatives with
 authority over every affected portion. The option must start off;
 declining must not cost access to the underlying non-training service.
 An uploader, administrator or intermediary has no such authority
 merely by holding that role.
+
+For Covered Interaction Data, identify the interaction categories
+and intended learning uses. For private interactions, also obtain
+each contributing user's voluntary, separate, affirmative opt-in
+before collection for reuse or repurposing. A user's choice cannot
+supply missing rights in project material; project permissions cannot
+supply the user's choice. The safeguards in this subsection apply
+to each opt-in. Obtain any other permissions required by law.
 
 Identify the materials and revisions, training purpose, model or
 family, recipients including affiliates, and time period. Record the
@@ -697,8 +787,8 @@ retained copies. Notify each recipient relying on that opt-in promptly;
 they too must stop. Withdrawal does not undo past compliant acts or
 discharge accrued publication obligations.
 
-Where both apply, this choice and acceptance under section 19(b)
-must be obtained separately. Opt-in never restores eligibility,
+Where applicable, obtain these choices separately from acceptance
+under section 19(b). Opt-in never restores eligibility,
 releases a model from sections 19–20 or imposes an acceptance gate
 on public downloads.
 
@@ -708,8 +798,11 @@ publish, fork, sync, back up, collaborate, search, request inference
 or otherwise work with Covered Material. You need not investigate
 the provider, review or negotiate its terms, change settings, opt out,
 monitor its conduct, stop submissions or migrate to keep NCRL rights.
-This protection continues if the provider changes terms, retains data,
-trains or otherwise acts outside its permission.
+Asking a service to work on Covered Material gives it no right to
+train on the interaction. You need not label conversations, track
+provenance for the provider, consent to training or publish messages.
+This protection continues if the provider changes terms, retains
+data, trains or otherwise acts outside its permission.
 
 For you, transmission to obtain the service alone is not Sharing
 with the provider, commissioning training, directing Productive Use
@@ -757,13 +850,34 @@ recipients obtain their own rights under section 10. Delete service
 copies when no longer needed, except as required by law; isolate
 legally retained copies from other use. Ordinary service permission
 does not cover the provider's own evaluation, benchmarking, product
-improvement or training. Platform Reuse requires opt-in under (c) before
-collection for that purpose. Sections 18–20, including the release
-deadlines, apply separately to all training. If a provider
-lacks the necessary permission, it must not begin or continue the
-affected processing under NCRL. Exclusion under section 18 controls
-even for ordinary service. Section 8 alone governs acts needed to
-meet outstanding disclosure obligations during exclusion.
+improvement or training. Platform Reuse requires prior opt-in under (c).
+Sections 18–20, including the release deadlines, apply separately to
+all training. Without the necessary permission, a provider must not
+begin or continue the affected processing under NCRL.
+Exclusion under section 18 controls even for ordinary service.
+Section 8 alone governs acts needed to meet outstanding disclosure
+and cure obligations during exclusion.
+
+(g) Interaction safeguards. Providers and their processors must keep
+service copies and traces out of training pipelines by default.
+Before any training reuse, identify the covered portions and verify
+the applicable permissions, opt-ins, scope and withdrawal status.
+If these cannot be established, do not admit the affected data to
+training or supply it for training under NCRL. If mixed records
+cannot be separated reliably, exclude the inseparable batch from
+training until resolved. This does not change ownership or the
+status of unrelated content.
+
+For training, keep a minimal, access-controlled record linking
+the source and revision, permissions, transformations and recipients
+to the affected datasets, runs and model versions. Preserve these
+links through each transfer. Require equivalent safeguards from
+processors and training recipients. Give an affected licensor redacted
+evidence of compliance on reasonable request, without disclosing
+private interactions. Use non-identifying references wherever possible.
+Do not retain raw conversations for proof or keep records longer
+than lawful and necessary. These duties do not displace deletion
+under (f).
 
 22. Productive Use of Modifications
 
