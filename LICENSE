@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 4
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.4
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 5
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.5
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–21 are integral to every grant.
@@ -26,6 +26,12 @@ To Share is to enable another person or entity to receive a copy.
 Network interaction alone is not Sharing. Ordinary output is not Covered
 Material unless it contains protected parts of Covered Material. Special
 rules for producing training inputs apply under section 19.
+
+A Conditional Schedule is an optional set of terms expressly elected
+under section 7(b). No Schedule applies by default. Without an applicable
+election the ordinary output rule above stands. A Schedule may address
+outputs or other subjects. It does not make independent work Covered
+Material or transfer copyright merely because a tool was used.
 
 You are the person or entity exercising rights. Eligibility requires
 that you are not excluded under section 18 and that your rights have
@@ -65,17 +71,27 @@ those limits. No platform default supplies training permission.
 Section 21(d) protects independent users. The provider's own acts,
 starting with collection, are subject to section 21(f).
 
+An applicable Schedule may vary defaults as authorized by section 7.
+Its license conditions govern only specified acts requiring the
+electing licensor's permission. Separate promises, including
+promises concerning private or independent work, require section 9
+assent and are not implied by this grant.
+
 Otherwise you may run and change Covered Material privately without
 publishing it. Apart from ordinary use of a service under section
 21(d), you may furnish it to eligible contractors solely to
 work for you under your direction, on terms requiring confidentiality
-and no independent use or retention. This alone does not invoke sections
-4–6. You must pass on this license and the notices, and comply with
+and no independent use or retention. Reserve the ability to make
+lawful disclosures required by this license or an agreed Schedule.
+This alone does not invoke sections 4–6. Pass on this license,
+the notices and any applicable election and Schedule. Comply with
 sections 13 and 18–21 where applicable.
+Private use and delegation do not defeat duties validly assumed
+for those circumstances.
 
 Licensors expressly reserve text and data mining rights wherever
-reservation is possible, including under Article 4(3) of EU Directive
-2019/790. NCRL licenses mining only on these terms. Nothing here
+reservation is possible, including under EU Directive 2019/790,
+Article 4(3). NCRL licenses mining only on these terms. Nothing here
 restricts acts lawful without this license, including fair use,
 mandatory research exceptions and use of unprotected facts or ideas.
 Section 21(e) distinguishes actual independent rights from claims
@@ -137,19 +153,63 @@ does not require support for changes or network access for a version
 that materially disrupts the network. None of these options replaces
 section 20 publication.
 
-7. Additional terms
+7. Additional terms and optional Conditional Schedules
 
-For contributions you control, you may give additional permissions or
-require reasonable attribution, change marking, protection against
-misrepresentation, limits on publicity or trademark use, different
-warranty or liability terms, or indemnity for obligations a distributor
-voluntarily assumes for others. Identify these terms in or alongside
-the affected source files. They cannot waive another licensor's rights.
+(a) Ordinary terms. For contributions you control, you may give
+additional permissions or require reasonable attribution, change
+marking, protection against misrepresentation, limits on publicity
+or trademark use, different warranty or liability terms, or indemnity
+for obligations a distributor voluntarily assumes for others.
+Identify these terms in or alongside the affected source files.
+They cannot waive another licensor's rights.
 
-Recipients may remove additional permissions when Sharing and disregard
-other added restrictions not authorized here. Sections 18–21 and all
-eligibility and publication conditions are part of NCRL itself. They
-cannot be removed as additional terms.
+Recipients may remove ordinary additional permissions under (a) when
+Sharing and disregard restrictions not authorized by this section.
+
+(b) Election. Rights holders may expressly elect a conditional
+exception, a conditional additional obligation, or both, solely for
+material and rights they can license. Before the affected act, supply
+a conspicuous, dated election with the material and the full, fixed
+text of each Schedule. Identify:
+
+  (1) the electing holders, the Work or component, its exact versions,
+      this NCRL version and the Schedule's title and version;
+  (2) the parties, acts and subject matter in scope, including the
+      tools, tool versions and output classes for any output rule;
+  (3) objective triggers, effective date, start and end of each
+      effect, exceptions, deadlines, cure and surviving duties; and
+  (4) the specific NCRL provisions varied, what is granted or required,
+      which terms are license conditions, which require separate
+      agreement, and how section 9 assent will be obtained.
+
+A template, example, repository setting, label or incomplete election
+alone activates nothing. No retroactive election or unilateral change
+is allowed. An exception applies only while and to the extent its
+conditions hold. On expiry the underlying rule resumes prospectively;
+loss of an exception alone is not a violation. Rights already
+granted for compliant acts are not withdrawn retroactively.
+
+(c) Limits. Within its stated scope a valid exception prevails over
+the identified default; a valid additional obligation supplements it.
+Neither may alter another holder's rights, displace applicable law
+or independent rights under section 2, override sections 7–10, 12,
+14, 17 or 18–21, or weaken eligibility, training reciprocity, public
+model access or independent user protection. No Schedule may reach
+works outside the designated scope or impose promises on nonparties.
+A Schedule may, for example, pair a compliant-use exception with
+an agreed duty to publish every specified tool output made during
+a violation period, even if unrelated to the particular violation.
+The link is use of the designated tool to generate that output.
+Otherwise NCRL controls.
+
+(d) Preservation. Within these limits an elected Schedule, including
+any paired exception and obligation, is expressly authorized, not a
+removable permission under (a) or an unauthorized further restriction.
+Keep the election and full Schedule together with this license on
+Sharing the designated material, including in modified distributions
+that contain it. Do not strip, disregard, replace or selectively
+retain its terms. This does not extend its stated scope or substitute
+for assent. Sections 18–21 remain integral and nonremovable.
 
 8. Termination and restoration
 
@@ -172,10 +232,20 @@ or if this is its first notice to you under NCRL and you fully cure
 within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
-Accrued publication obligations survive. During termination or exclusion
-the sole permission retained is to do what is strictly necessary to
-complete, correct and maintain required releases, source offers and
-notices for prior acts. This is not permission to continue ordinary
+Termination, exclusion and restoration do not discharge accrued
+publication duties. An enforceable Schedule agreement may expressly
+continue after termination or exclusion and impose new duties when
+specified acts occur during that period, even without permission.
+Late discovery does not postpone a trigger. Such duties survive
+restoration as agreed. A broken contractual promise alone is not
+automatically a breach of a license condition.
+
+During termination or exclusion the sole permission retained is to
+do what is strictly necessary to complete, correct and maintain
+required releases, Corresponding Source, source offers and notices,
+including for duties triggered after loss of rights. This permits
+copying and public delivery necessary for compliance, not further
+generation or use of the tool. It does not permit continued ordinary
 operations, including collection, hosting, inference, training or
 deployment. Restoration is prospective and does not settle past claims.
 Compliant, eligible recipients keep their own grants. A platform's
@@ -189,6 +259,22 @@ this license for an act requiring permission, including making a copy
 on receipt, you accept its conditions for that act. Without it you
 must have another lawful basis.
 
+For a Schedule's contractual obligations, the electing party and
+each entity to be bound must separately and validly agree before
+the covered conduct. Present the complete election, Schedule and
+license prominently, explain material consequences and allow review
+and questions. Use a signature or a distinct, initially unchecked
+affirmative acceptance by a person with authority. Retain the exact
+texts and versions shown, scope, parties, authority, acceptance act,
+date, time and evidence of notice and explanation.
+
+Election, receipt, use, silence, a default or general acceptance of
+NCRL alone is not such assent. Without valid assent, no Schedule
+contract is inferred. A Schedule may expressly require prior agreement
+to obtain specified copyright permissions; absent agreement those
+permissions are unavailable, not a basis for deeming a promise made.
+All other grants remain subject to their own conditions.
+
 10. Downstream rights
 
 Each eligible recipient obtains rights directly from the licensors
@@ -199,7 +285,13 @@ gives an eligible successor access to the Corresponding Source its
 predecessor holds or can reasonably obtain. No transaction passes
 rights to an excluded party.
 
-Do not restrict the exercise of NCRL rights further, including through
+Section 7 expressly authorizes the applicable Schedule as part of
+the specified grant. The recipient takes that grant subject to its
+license conditions. Transmitting a Schedule does not bind recipients
+to another's contract or impose it on independent outputs they receive.
+Each party's own contractual assent is governed by section 9.
+
+Outside section 7, do not restrict NCRL rights further, including through
 royalties, conflicting contracts or patent claims against authorized
 acts. You need not police unrelated recipients. Section 18 governs
 directed supply and action for others.
@@ -235,6 +327,15 @@ sets of obligations, do not undertake the affected act under NCRL.
 In particular, do not start training if the required release would
 violate law or rights you cannot clear.
 
+Before relying on a Schedule, secure authority for its required
+performance, including from contractors. If you cannot comply, do not
+undertake the affected act. Never disclose material unlawfully or
+grant rights you lack. Perform every lawful, separable duty immediately
+when due, identify any withheld portions and the specific barrier
+to the extent lawful, and seek clearance promptly. A partial release
+does not count as complete performance. Neither an exception nor an
+additional obligation grants rights in third-party material.
+
 13. Network interaction
 
 If you modify Covered Material and let users interact remotely with
@@ -253,6 +354,12 @@ is no special permission to combine works under conflicting licenses.
 Only the version identified above applies. A later draft, release or
 change of repository contents does not alter an existing grant. Use
 another version only with authorization from the relevant rights holders.
+
+The same rule applies to the election and Schedule versions supplied
+under section 7. A change requires a new prospective election and,
+for contractual changes, fresh assent under section 9. A requirement
+to release under the same NCRL version means this exact draft, not a
+later text. It does not automatically elect a Schedule for the release.
 
 15. Warranty
 
@@ -346,8 +453,9 @@ modify them removes that asymmetry. An internal-only model is not an
 external offer under (ii). One noncommercial test is exempt from (ii)
 for up to 90 consecutive days from first external access per family.
 The exemption ends on commercial use or expiry, whichever comes first.
-Continued selective access then counts immediately. Renaming does not
-restart the period. None of these rules delays or excuses an NCRL release.
+Continued selective access then counts immediately under (ii).
+Renaming does not restart the period. None of these rules delays or
+excuses an NCRL release.
 
 (d) Simultaneous effect. At the triggering act or missed deadline,
 every member and affiliate in (a) is excluded in full, simultaneously,
@@ -358,7 +466,8 @@ This includes running, copying, scraping, training, evaluation, hosting,
 modification and distribution to the extent permission is required.
 Prior compliant acts are not undone. Group exclusion determines each
 member's eligibility; it does not itself establish agency, contract
-assent or joint liability.
+assent or joint liability. Affiliation alone neither attributes one
+member's acts to another nor binds a nonsignatory to a Schedule.
 
 All new affiliates join the exclusion immediately on affiliation.
 Successors and transferees continuing the triggering business, and
@@ -394,6 +503,10 @@ Only then, after 30 uninterrupted days, do eligibility and rights
 terminated for that conduct return automatically and prospectively.
 Any separately terminated rights remain unavailable until reinstated
 under section 8.
+
+No Schedule grants a grace period or shortens these requirements.
+Where an agreed duty runs until restoration, mere cessation, a
+promise to cure or recovery of only some rights does not end it.
 The 30 days are not a grace period for continued use. No list,
 announcement or individual designation is needed to apply this section.
 
@@ -577,6 +690,12 @@ commissioning of training or deliberate supply for another's reuse
 remains subject to the applicable terms. Acting for an excluded
 party or intentionally routing its training through a user account
 is not independent use. The safe harbor gives the provider no rights.
+
+No Schedule may shift a provider's conduct, consent burden or
+publication duties to an independent user. Merely choosing a service
+is neither assent to a Schedule nor commissioning the provider's
+independent activities. A Schedule does not replace the separate
+choices required under sections 19(b) and 21(c).
 
 (e) Independent rights. Calling a platform term an independent grant
 does not satisfy this section or defeat section 18. NCRL neither
