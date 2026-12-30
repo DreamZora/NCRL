@@ -1,6 +1,6 @@
 # No-Capture Reciprocal License (NCRL)
 
-**English** · [简体中文](README.zh-CN.md) · 1.0 — Draft 11
+**English** · [简体中文](README.zh-CN.md) · 1.0 — Draft 12
 
 > What you take from the commons, you must give back to the commons.<br>
 > 取之于众，必还于众。
@@ -33,9 +33,13 @@ This protects your choice of tool. Your own redistribution, network service, tra
 > Make adoption easy, contribution natural, and capture costly.<br>
 > 让采用变得容易，让回馈成为自然，让攫取付出代价。
 
-**Yes.** Internal commercial R&D, feasibility studies, prototypes, debugging, testing and validation alone do not trigger public release under §22. Separate duties for distribution, remote interaction and model training still apply during development.
+**Yes. What matters is the role of the modified version, not the number of runs.** Internal commercial R&D can include feasibility studies, prototyping, debugging and validation. Under §22(a)–(b), distinguish these cases:
 
-Suppose you test 50 revisions of a modified compiler. Only revision 37 produces the design you commit to volume production. If the others were only experiments, publish the complete Corresponding Source of **revision 37** before that handoff. You need not publish all 50 revisions or the independent design itself. Calling live production a test does not change the result.
+- **Testing the tool.** Running a modified compiler 1,000 times in a continuous integration (CI) job solely to compare its correctness or speed does not trigger §22. Neither does a temporary trial to explore a design.
+- **Relying on the tool.** When the team depends on that compiler for routine builds or release checks, this is Routine Operational Adoption. Unless §7(e) applies, publish its complete Corresponding Source **before the first run in that role**, even if testing continues and the product never ships.
+- **Adopting a result.** Suppose you tested 50 revisions without adopting any as a routine tool. If revision 37 alone produced the design you commit to volume production, publish that version’s source before the handoff. You need not publish the other 49 revisions or the independent design itself.
+
+Duration, headcount and automation do not settle the question. A live commercial service still triggers §22, and distribution, remote interaction and model training have independent requirements even during development.
 
 ## Can a project set conditional terms?
 
@@ -77,7 +81,7 @@ For private interactions, the provider also needs each contributing user’s sep
 | Scenario | Obligation |
 | --- | --- |
 | Users interact remotely with a version you modified | Prominently offer every remote user free access to that version’s Corresponding Source (§13). |
-| You adopt a modified version for regular operations, provide a live commercial service, or commit the version or its direct result to volume production or final delivery | Publish the complete Corresponding Source of each adopted version under the same NCRL draft **before** its first non-exempt Productive Use. Keep it freely available throughout use and for at least three years from the later of that first use and complete publication (§22). |
+| You rely on a modified version in a routine workflow (including R&D), provide a live commercial service with it, or commit the version or its direct result to volume production or final delivery | Publish the complete Corresponding Source of each adopted version under the same NCRL draft **before** its first non-exempt Productive Use. Keep it freely available throughout use and for at least three years from the later of that first use and complete publication (§22). |
 | You use the software as a tool on unrelated data, or perform inference, retrieval or evaluation without using those steps to train a model | No model release for that act alone. Other terms still apply (§19). |
 | You train, fine-tune or distill a model under §19, including through synthetic examples | Publish before the first production use, sharing outside the training team, remote service or use to start another run, whichever comes first. Internal production counts (§20). |
 | A covered training run is experimental, continues for months or ends without deployment | Publish the latest state every 30 days from the first covered update. For a completed, stopped or abandoned run, publish the final state within 30 days of the last parameter update. Earlier triggers still apply (§20). |
@@ -93,8 +97,8 @@ Use NCRL only for material you have the right to license. Copy [LICENSE](LICENSE
 
 ```text
 Copyright (c) <year> <rights holder>
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.11
-Licensed under NCRL 1.0 — Draft 11. See LICENSE, especially sections 7–10 and 18–22.
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.12
+Licensed under NCRL 1.0 — Draft 12. See LICENSE, especially sections 7–10 and 18–22.
 No platform training permission by default. See LICENSE section 21.
 Text and data mining rights reserved, subject to LICENSE and applicable law.
 ```
@@ -103,7 +107,7 @@ This is a [custom license reference](https://github.com/spdx/spdx-spec/blob/v2.3
 
 Use a machine-readable mining reservation on public download endpoints you control (§4). For directed delivery of training inputs, obtain and record express acceptance before transfer (§19). Downloads under §§20 and 22 must remain ungated.
 
-The [delivery guide](docs/implementation.md) and [election form](schedules/election.md) use Draft 6. For a new Draft 11 election, use the identifier above and the current [license](LICENSE); earlier grants do not automatically change (§14).
+The [delivery guide](docs/implementation.md) and [election form](schedules/election.md) use Draft 6. For a new Draft 12 election, use the identifier above and the current [license](LICENSE); earlier grants do not automatically change (§14).
 
 ## Research and history
 
