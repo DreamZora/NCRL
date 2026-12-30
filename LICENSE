@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 7
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.7
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 8
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.8
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–22 are integral to every grant.
@@ -72,8 +72,9 @@ starting with collection, are subject to section 21(f).
 
 An applicable Schedule may vary defaults as authorized by section 7.
 Its license conditions govern only specified acts requiring the
-electing licensor's permission. Separate contractual promises require
-section 9 assent and are not implied by this grant.
+electing licensor's permission. Section 9(a) governs those conditions.
+Contractual promises require distinct assent under section 9(b) and
+are not implied by this grant.
 
 Subject to these conditions, you may run and change Covered Material
 privately without publication. Internal Productive Use of a
@@ -179,8 +180,9 @@ text of each Schedule. Identify:
   (3) objective triggers, effective date, start and end of each
       effect, exceptions, deadlines, cure and surviving duties; and
   (4) the specific NCRL provisions varied, what is granted or required,
-      which terms are license conditions, which require separate
-      agreement, and how section 9 assent will be obtained.
+      which terms are license conditions and which are contractual
+      promises. For any such promise, specify how assent may be given
+      under section 9 and any act proposed to signify it.
 
 A template, example, repository setting, label or incomplete election
 alone activates nothing. No retroactive election or unilateral change
@@ -230,10 +232,10 @@ within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
 Stopping use, termination, exclusion and restoration do not discharge
-accrued publication or availability duties. A separate agreement
-governs the survival of contractual obligations within section 7's
-limits. Breach of a contractual promise alone is not automatically
-a breach of a license condition.
+accrued publication or availability duties. The parties' valid
+agreement governs the survival of contractual obligations within
+section 7's limits. Breach of a contractual promise alone is not
+automatically a breach of a license condition.
 
 During termination or exclusion the sole permission retained is to
 do what is strictly necessary to complete, correct and maintain
@@ -245,28 +247,66 @@ Compliant, eligible recipients keep their own grants. A platform's
 breach does not terminate an independent user's rights. No cure or
 notice is required of the user for conduct protected by section 21(d).
 
-9. Acceptance
+9. License conditions and contractual assent
 
-Possession of a copy alone requires no acceptance. If you rely on
-this license for an act requiring permission, including making a copy
-on receipt, you accept its conditions for that act. Without it you
-must have another lawful basis.
+(a) License conditions. Possession alone requires no acceptance.
+If you rely on NCRL for an act requiring permission, including making
+a copy on receipt, you must meet all applicable license conditions,
+including those validly elected under section 7. Otherwise you need
+an independent lawful basis for the act. Unless expressly required
+under NCRL, no separate contract, signature, account or click is needed.
+NCRL's eligibility, termination and disclosure rules apply whether or
+not a separate contract is formed.
 
-For a Schedule's contractual obligations, the electing party and
-each entity to be bound must separately and validly agree before
-the covered conduct. Present the complete election, Schedule and
-license prominently, explain material consequences and allow review
-and questions. Use a signature or a distinct, initially unchecked
-affirmative acceptance by a person with authority. Retain the exact
-texts and versions shown, scope, parties, authority, acceptance act,
-date, time and evidence of notice and explanation.
+(b) Contractual promises. A Schedule's contractual promises require
+valid assent to those specific promises by the electing party and
+each party to be bound, acting personally or through an authorized
+representative. Before seeking assent, prominently present the full
+license, election and Schedule, explain material terms and their
+legal consequences, and allow review and questions.
 
-Election, receipt, use, silence, a default or general acceptance of
-NCRL alone is not such assent. Without valid assent, no Schedule
-contract is inferred. A Schedule may expressly require prior agreement
-to obtain specified copyright permissions; absent agreement those
-permissions are unavailable, not a basis for deeming a promise made.
-All other grants remain subject to their own conditions.
+Subject to (f), assent may be shown by signature, affirmative
+electronic confirmation, an organization-wide agreement or any
+other method valid under applicable law. Conduct qualifies only if
+the offer identifies the act and its legal effect in advance and
+the act, after that notice, demonstrably and unambiguously conveys
+assent to the specified promises. Assent by conduct takes effect
+no earlier than that act.
+
+Distinct assent does not require a separate document. An agreement
+may cover repeated acts within its scope without renewed assent for
+each download or build. Section 14 governs changes.
+
+(c) Evidence. A party invoking a contractual promise must be able to
+show who agreed, their authority, the exact texts, versions and scope
+presented, the notice and explanations given, and how and when assent
+was manifested. Retain sufficient lawful evidence of those facts.
+
+(d) No presumed assent. Election by a rights holder, silence, defaults,
+failure to opt out, receipt, download, possession, installation,
+ordinary or continued use, automated processing or general acceptance
+of NCRL does not by itself establish assent to a contractual promise.
+An automated job may perform an existing agreement; its execution
+alone does not create one.
+
+(e) Independent effect. Subject to section 17, an absent, invalid or
+unenforceable promise does not by itself defeat an otherwise valid
+license condition or expand the grant. If a valid Schedule under
+section 7 expressly makes a specified permission contingent on
+prior agreement, that permission is unavailable until the requirement
+is met. No promise is inferred. Other permissions remain subject to
+their own conditions.
+
+(f) Special requirements prevail. Observe any required form and any
+requirement for separate or explicit consent under applicable law
+or this license, including the writing requirements in sections 15
+and 16. Nothing in this section replaces or relaxes the express
+acceptance and records required by section 19(b) for directed delivery
+of training material or the prior, voluntary, separate affirmative
+opt-in required by section 21(c) for Platform Reuse. Obtain each
+independently where applicable. Section 21(d) continues to protect
+independent users. Do not condition public downloads required by
+sections 20 and 22 on contractual assent.
 
 10. Downstream rights
 
@@ -462,7 +502,8 @@ modification and distribution to the extent permission is required.
 Prior compliant acts are not undone. Group exclusion determines each
 member's eligibility; it does not itself establish agency, contract
 assent or joint liability. Affiliation alone neither attributes one
-member's acts to another nor binds a nonsignatory to a Schedule.
+member's acts to another nor establishes another member's assent
+to a Schedule's contractual promises.
 
 All new affiliates join the exclusion immediately on affiliation.
 Successors and transferees continuing the triggering business, and
