@@ -1,12 +1,28 @@
 # NCRL 演进记录 / Design history
 
-## 2026-12-30 · DGPL → NCRL · 1.0 Draft 4 / 草案 4
+## 2026-12-30 · NCRL 1.0 Draft 5 / 草案 5
 
 [Current license / 现行草案](LICENSE) · [中文参考译本](LICENSE.zh-CN.md)
 
-DGPL was renamed **No-Capture Reciprocal License (NCRL)**. The name reflects the two central rules: conduct-based exclusion and reciprocal model publication. The license remains at **1.0 Draft 4** under the identifier `LicenseRef-NCRL-1.0-draft.4`. The substantive terms are unchanged. Existing grants retain their original text and identifier (§14).
+**Optional Conditional Schedules.** Draft 4 allowed ordinary additional permissions to be removed and unapproved restrictions to be ignored. That would let a recipient separate a tool exception from its intended reciprocal obligation. Draft 5 §§0, 2, 7 and 10 allow holders to elect a conditional exception, an additional duty or both. A valid election travels intact with the specified material. Without one, ordinary output rules are unchanged.
 
-DGPL 更名为**反攫取互惠许可证（NCRL）**。新名称体现两项核心规则：按行为排除，以及训练后公开模型的互惠义务。版本仍为 **1.0 第 4 号草案**，新标识符为 `LicenseRef-NCRL-1.0-draft.4`。实质条款不变，既有授权沿用原文本和标识符（第 14 条）。
+**可选条件性附约。** 草案 4 允许移除普通额外许可、忽略未获授权的限制，工具豁免与配套义务可能因此分离。草案 5 第 0、2、7、10 条允许权利人选用条件性豁免、附加义务或两者并用。有效选用的条款须完整随指定材料传递。未选用时普通输出规则不变。
+
+**Two decisions.** A holder’s [election](schedules/election.md) does not establish a user’s contractual assent (§9). The optional [ODS-1.0](schedules/output-disclosure.md) pairs compliant output freedom with an immediate publication promise for violation-period outputs. Sections 8, 12, 18 and 21 address new duties after termination, limits on disclosure, group eligibility and independent users. No grace period or permission to continue generation was added. [Examples](docs/schedule-examples.md) · [Legal risks](docs/research/additional-terms.md)
+
+**两项决定。** 权利人[选用](schedules/election.md)不代表用户已同意合同（第 9 条）。可选的 [ODS-1.0](schedules/output-disclosure.md)将合规产物自由许可与违规期产物立即公开承诺配套。第 8、12、18、21 条协调终止后的新增义务、披露界限、集团资格与独立用户保护。没有新增宽限期或继续生成的权限。[示例](docs/schedule-examples.md) · [法律风险](docs/research/additional-terms.md)
+
+**Adoption:** `LicenseRef-NCRL-1.0-draft.5`. Obtain authority to move to Draft 5; §14 prevents automatic upgrades and retroactive elections. Record the Schedule and its version separately.
+
+**采用标识：** `LicenseRef-NCRL-1.0-draft.5`。须取得切换到草案 5 的权限；第 14 条不允许自动升级或追溯选用。另行记录附约和版本。
+
+## 2026-12-30 · DGPL → NCRL · 1.0 Draft 4 / 草案 4
+
+[NCRL Draft 4 archive / 更名后的草案 4 存档](versions/NCRL-1.0-draft.4/LICENSE) · [中文存档](versions/NCRL-1.0-draft.4/LICENSE.zh-CN.md)
+
+DGPL was renamed **No-Capture Reciprocal License (NCRL)**. The name reflects the two central rules: conduct-based exclusion and reciprocal model publication. The renamed text retained **1.0 Draft 4** with the identifier `LicenseRef-NCRL-1.0-draft.4`. The substantive terms did not change. Existing grants retain their original text and identifier (§14).
+
+DGPL 更名为**反攫取互惠许可证（NCRL）**。新名称体现两项核心规则：按行为排除，以及训练后公开模型的互惠义务。更名后沿用 **1.0 第 4 号草案**，标识符为 `LicenseRef-NCRL-1.0-draft.4`。实质条款不变，既有授权沿用原文本和标识符（第 14 条）。
 
 ## 2026-12-29 · DGPL 1.0 Draft 4 / 草案 4
 

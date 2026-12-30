@@ -1,6 +1,6 @@
 # Does a default setting authorize training? / 平台默认开启就能训练吗？
 
-2026-12-29 · [NCRL 1.0 — Draft 4, §§2, 18–21](../../LICENSE) · [Delivery and evidence / 交付与取证](../implementation.md)
+2026-12-29 · [NCRL 1.0 — Draft 5, §§2, 18–21](../../LICENSE) · [Delivery and evidence / 交付与取证](../implementation.md)
 
 **Under NCRL, no.** Draft 1 left independent permissions intact without specifying what a platform could infer from a default. Draft 2 separated a provider’s reuse of material obtained through its service from independent training under §§19–20. For the former, §21 requires a separate, affirmative, verifiable choice by someone with authority. Silence, public visibility, a preselected setting or failure to opt out cannot supply that choice. Under §18(b)(3), putting such a default into effect can disqualify the provider’s group before any training takes place. That test is distinct from whether a separate contract is enforceable.
 

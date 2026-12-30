@@ -1,6 +1,6 @@
 # From network source to model release / 从网络源码到训练公开
 
-2026-12-29 · [NCRL 1.0 — Draft 4](../../LICENSE) · [Design history / 演进记录](../../HISTORY.md)
+2026-12-30 · [NCRL 1.0 — Draft 5](../../LICENSE) · [Design history / 演进记录](../../HISTORY.md)
 
 **What if a team trains privately and never releases anything?** AGPLv3’s network provision does not reach that situation by itself. NCRL attaches publication duties to permission to copy, adapt or extract protected training inputs. Enforcement depends on whether that step requires permission, whether the condition holds, who made a promise and what relief a court can grant.
 
@@ -15,6 +15,7 @@ We first compared grants, triggers and downstream rights in the two licenses bel
 
 | Record / 研究记录 | Question / 核查的问题 | Drafting consequence / 对草案的影响 |
 | --- | --- | --- |
+| [Conditional Schedules / 条件性附约](additional-terms.md) | Does an output promise follow automatically from tool use?<br>使用工具就自动承担产物公开承诺吗？ | §§0, 7–10: Distinguish the election, license conditions and affirmative contract assent.<br>区分权利人选用、许可条件和合同明示同意。 |
 | [Safe harbors / 安全港](safe-harbors.md) | Is ordinary use a breach? When do the two 30-day periods start?<br>正常使用是否违约？两个 30 日分别何时起算？ | §§8, 18, 21: Protect users from the outset. Distinguish individual restoration from group eligibility.<br>用户自始受保护，个体恢复授权与集团恢复资格分开判断。 |
 | [Platform defaults / 平台默认授权](platforms.md) | Can an account setting stand in for a rights holder’s decision?<br>账户开关能代替权利人的决定吗？ | §§10, 18(b)(3), 21: Separate group eligibility, opt-in and external contracts.<br>分开判断集团资格、主动同意和外部合同。 |
 | [Treaties / 国际条约](international.md) | Which works or compilations qualify, and who faces a cross-border claim?<br>作品、事实、汇编如何区分？跨境向谁追责？ | §§0, 2, 17: Limit the grant to actual rights and preserve local law.<br>限定权利范围，保留当地法。 |
@@ -36,7 +37,7 @@ Reading the [19 November 2007 AGPLv3 text][agpl], we separated who receives sour
 | --- | --- | --- |
 | 0–2 | Corresponding source, private use, contractors / 对应源码、私用、委托处理 | Add data, models, eligibility and training conditions / 加入数据、模型、身份与训练条件 |
 | 3–6 | Technical measures, notices, whole-work reciprocity, source delivery, installation / 技术措施、声明、整体同许可、源码交付、安装信息 | Add machine-readable reservations; physical delivery cannot replace publication / 增加机器可读保留；实物交付不能替代模型公开 |
-| 7–10 | Additional terms, cure, acceptance, direct downstream grants / 附加条款、终止补救、接受、下游直接授权 | Make §§18–21 integral; distinguish breach from group eligibility / §§18–21 不可剥离；区分个体违约和集团资格 |
+| 7–10 | Additional terms, cure, acceptance, direct downstream grants / 附加条款、终止补救、接受、下游直接授权 | Preserve elected Schedules and §§18–21; distinguish assent from eligibility / 保留已选附约和第 18–21 条；区分同意与资格 |
 | 11–12 | Patent grant and conflicting obligations / 专利授权及冲突义务 | Limit grants to eligible recipients; require clearance before training / 仅向有资格者授权；无法公开不得依此开训 |
 | 13–14 | Network interaction and versioning / 网络交互、版本选择 | Link served models to releases; omit special GPLv3 combination permission and fix the version / 服务模型时加公开链接；删除 GPLv3 特别组合许可，锁定版本 |
 | 15–17 | Warranty, liability and local effect / 担保、责任、属地适用 | Address mandatory rules and partial invalidity / 明确强制法与条款部分失效的处理 |
@@ -62,6 +63,12 @@ Draft 3 adopts the independent-user principle of MITNC-1.1 §2(d) across platfor
 Draft 4 extends immediate group exclusion to every NCRL breach by a platform operator, its acting processor or an affiliate of either. Section 8 cannot restore their rights provisionally. The [verification period](safe-harbors.md) begins only after complete, publicly verifiable correction.
 
 草案 4 将集团即时排除扩展到平台运营者、代其行事的处理方或任一方关联实体的所有 NCRL 违约。不得依第 8 条暂时恢复其权利。只有全面整改且可公开核验后，[核验期](safe-harbors.md)才开始。
+
+## Why make the output rule optional? / 为什么产物规则要单独选用？
+
+The [GCC Runtime Library exception 3.1](https://spdx.org/licenses/GCC-exception-3.1.html) illustrates a narrow permission for combinations involving runtime material. That addresses rights in incorporated code. A demand for independent source, including an internal build with no tool code, needs a distinct basis. Draft 5 lets holders document the permissions and the separate promises in one fixed Schedule. Compare [the examples](../schedule-examples.md) with [the enforceability analysis](additional-terms.md).
+
+[GCC 运行库例外 3.1](https://spdx.org/licenses/GCC-exception-3.1.html)展示了对包含运行库材料的组合授予有限许可的做法。它处理的是嵌入代码的权利。要求公开独立源码，包括完全不含工具代码的内部构建，则需另有依据。草案 5 允许权利人在固定附约内分别列出许可和独立承诺。参见[示例](../schedule-examples.md)和[可执行性分析](additional-terms.md)。
 
 ## Editable versus open / 可修改与开放的区别
 
