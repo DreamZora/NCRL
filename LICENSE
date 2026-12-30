@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 11
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.11
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 12
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.12
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–22 are integral to every grant.
@@ -96,9 +96,9 @@ Contractual promises require distinct assent under section 9(b) and
 are not implied by this grant.
 
 Subject to these conditions, you may run and change Covered Material
-privately without publication. Internal research and testing alone
-do not trigger section 22. For operational use, see section 22 and
-the limited exception in section 7(e).
+privately without publication. Section 22 distinguishes experimental
+use from Routine Operational Adoption, including within research
+and development. Section 7(e) provides a limited internal exception.
 
 Apart from ordinary use under section 21(d), you may furnish Covered
 Material to eligible contractors solely to work for you under your
@@ -945,21 +945,35 @@ This duty applies by default, subject only to section 7(e), whether
 you made the Modification yourself or obtained it from another.
 Productive Use begins at the earliest of these events:
 
-  (1) putting the Modification into actual use in regular business
-      operations, including internal operations;
+  (1) Routine Operational Adoption of the Modification, including
+      in internal operations;
   (2) using it to deliver a live commercial service to others; or
   (3) committing the Modification or a specific result it directly
       produced to volume production or final delivery to another
       party. Releasing a design for volume manufacture counts even
       if the tool is never run again.
 
-(b) Development boundary. Personal study, non-production research,
-internal commercial development, feasibility studies, prototyping,
-debugging, testing and design validation alone are not Productive
-Use. Abandoned branches, intermediate builds and experiments that
-merely inform later work do not trigger this section. When the use
-changes, (a) applies only to the versions actually adopted or directly
-used to produce the adopted result, not every development revision.
+Routine Operational Adoption occurs when you first rely on a version
+as a regular tool, service, infrastructure component or process step
+in actual work. This includes routine builds, checks or release
+decisions in a research or development workflow, even if the product
+is never launched, delivered or manufactured. A first run in that
+role suffices. Run count, frequency, duration, number of users and
+degree of automation do not, alone or together, establish that role.
+
+(b) Development boundary. Internal commercial development includes
+in-house exploration, prototyping and validation of a technology
+or product intended for commercial use. Neither that development nor
+personal study, non-production research, feasibility studies, debugging
+or testing triggers this section unless an event in (a) occurs.
+
+Evaluating the Modification's own suitability, correctness or
+performance, or temporarily trying it to explore a design, does not
+itself constitute Routine Operational Adoption. If that version also
+performs a regular operational role, concurrent testing does not
+exempt that role. If use changes, (a) applies only to versions
+actually adopted or directly used to produce the adopted result,
+not to experiments or intermediate revisions that merely informed it.
 
 Actual use controls, not formal approval or labels. Calling live
 operations a pilot, splitting production into short tests, cycling
