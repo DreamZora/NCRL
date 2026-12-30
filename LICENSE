@@ -1,8 +1,8 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 6
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.6
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 7
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.7
 
 This is a standalone, source-available license. Sections 0–17 rework
-the provisions of AGPLv3. Sections 18–21 are integral to every grant.
+the provisions of AGPLv3. Sections 18–22 are integral to every grant.
 There is no alternative grant under AGPLv3.
 
 Permission to reproduce and distribute this license document unchanged,
@@ -63,8 +63,10 @@ No trademark license is granted.
 These permissions are subject to this entire license. In particular,
 section 18 limits who receives permission. Sections 19–21 condition
 permission to copy, adapt, extract or otherwise use protected material
-for training. No private-use, service or outsourcing provision overrides
-those limits. No platform default supplies training permission.
+for training. Permission to make, copy, adapt, run or deploy a
+Modification for Productive Use is conditional on section 22.
+No private-use, service or outsourcing provision overrides these
+conditions. No platform default supplies training permission.
 Section 21(d) protects independent users. The provider's own acts,
 starting with collection, are subject to section 21(f).
 
@@ -73,15 +75,18 @@ Its license conditions govern only specified acts requiring the
 electing licensor's permission. Separate contractual promises require
 section 9 assent and are not implied by this grant.
 
-Otherwise you may run and change Covered Material privately without
-publishing it. Apart from ordinary use of a service under section
-21(d), you may furnish it to eligible contractors solely to
-work for you under your direction, on terms requiring confidentiality
-and no independent use or retention. Reserve the ability to make
-lawful disclosures required by this license or an agreed Schedule.
-This alone does not invoke sections 4–6. Pass on this license,
+Subject to these conditions, you may run and change Covered Material
+privately without publication. Internal Productive Use of a
+Modification remains subject to section 22.
+
+Apart from ordinary use under section 21(d), you may furnish Covered
+Material to eligible contractors solely to work for you under your
+direction, on terms requiring confidentiality and no independent use
+or retention. Reserve the ability to make lawful disclosures required
+by this license or an agreed Schedule.
+This transfer alone does not invoke sections 4–6. Pass on this license,
 the notices and any applicable election and Schedule. Comply with
-sections 13 and 18–21 where applicable.
+sections 13 and 18–22 where applicable.
 Private use and delegation do not defeat duties validly assumed
 for those circumstances.
 
@@ -147,7 +152,7 @@ authorization keys and other information needed to install and run
 modified versions on it, unless nobody retains that ability. This
 does not require support for changes or network access for a version
 that materially disrupts the network. None of these options replaces
-section 20 publication.
+publication under section 20 or 22.
 
 7. Additional terms and optional Conditional Schedules
 
@@ -188,10 +193,11 @@ granted for compliant acts are not withdrawn retroactively.
 the identified default; a valid additional obligation supplements it.
 Neither may alter another holder's rights, displace applicable law
 or independent rights under section 2, override sections 7–10, 12,
-14, 17 or 18–21, or weaken eligibility, training reciprocity, public
-model access or independent user protection. No Schedule may reach
-works outside the designated scope or impose promises on nonparties.
-In any conflict beyond the authorized scope, NCRL controls.
+14, 17 or 18–22, or weaken eligibility, training reciprocity, public
+access under sections 20 and 22 or independent user protection.
+No Schedule may reach works outside the designated scope or impose
+promises on nonparties. In any conflict beyond the authorized scope,
+NCRL controls.
 
 (d) Preservation. Within these limits an elected Schedule, including
 any paired exception and obligation, is expressly authorized, not a
@@ -200,7 +206,7 @@ Keep the election and full Schedule together with this license on
 Sharing the designated material, including in modified distributions
 that contain it. Do not strip, disregard, replace or selectively
 retain its terms. This does not extend its stated scope or substitute
-for assent. Sections 18–21 remain integral and nonremovable.
+for assent. Sections 18–22 remain integral and nonremovable.
 
 8. Termination and restoration
 
@@ -223,11 +229,11 @@ or if this is its first notice to you under NCRL and you fully cure
 within 30 days after receiving it. Neither route overrides section 18.
 Acquiring another copy does not cure termination or exclusion.
 
-Termination, exclusion and restoration do not discharge accrued
-publication duties. A separate agreement governs the survival of
-contractual obligations within section 7's limits. Breach of a
-contractual promise alone is not automatically a breach of a
-license condition.
+Stopping use, termination, exclusion and restoration do not discharge
+accrued publication or availability duties. A separate agreement
+governs the survival of contractual obligations within section 7's
+limits. Breach of a contractual promise alone is not automatically
+a breach of a license condition.
 
 During termination or exclusion the sole permission retained is to
 do what is strictly necessary to complete, correct and maintain
@@ -310,8 +316,9 @@ patent defenses and implied licenses remain available.
 An order, contract, duty of confidentiality or third-party license
 that prevents compliance does not excuse it. If you cannot meet both
 sets of obligations, do not undertake the affected act under NCRL.
-In particular, do not start training if the required release would
-violate law or rights you cannot clear.
+In particular, do not start training or put a Modification to
+Productive Use under section 22 if the required release would violate
+law or rights you cannot clear.
 
 Before relying on a Schedule, secure authority for its required
 performance, including from contractors. If you cannot comply, do not
@@ -329,6 +336,8 @@ that version over a network, prominently offer every such user free
 network access to its Corresponding Source throughout the interaction.
 Provide a working link in the interface or, for an API, in its responses
 or readily visible documentation. This applies even without Sharing.
+If section 22 also applies, link to the public release for that
+version. Access limited to remote users does not satisfy section 22.
 
 If you serve a model subject to section 20, identify the version
 and link to its public Model Source in the same way, modified or not.
@@ -408,12 +417,12 @@ together or through others, engage in any of these practices:
           substantially equivalent capability from the public on
           published, reasonably obtainable, nondiscriminatory terms.
 
-  (2) They miss a required release under sections 19–20, omit or
+  (2) They miss a required release under sections 19–20 or 22, omit or
       withdraw a required component during the access period, or evade
       those conditions, including by deliberately concealing provenance
       or control, splitting operations or acting through another party.
-      This ground applies to every model type, including private and
-      single-purpose models.
+      This ground covers every model type, including private and
+      single-purpose models, and every Modification subject to section 22.
 
   (3) They put into effect or maintain a platform term, setting or
       practice that claims or enables Platform Reuse of third-party
@@ -512,7 +521,7 @@ Merely running software as a tool on unrelated data, inference,
 retrieval without learning, or evaluation that does not feed training
 is not training. Reusing protected content from those steps or training
 inputs derived from it as a learning signal does count.
-Other conditions, including sections 13 and 18, still apply.
+Other conditions, including sections 13, 18 and 22, still apply.
 
 (b) Chain of use. Keep the origin, version, supplied rights information
 and processing history with training inputs or in a linked manifest
@@ -522,7 +531,7 @@ from Covered Material for such training, pass on the record and these
 terms and license your rights in those materials under NCRL. Before
 directed delivery of Covered Material or such intermediates for
 training, including to a contractor, obtain express acceptance of this
-license, highlighting sections 18–21. Document the accepting party,
+license, highlighting sections 18–22. Document the accepting party,
 authority, version and date. Public release under section 20 requires
 the notices and manifest, not an acceptance gate. Do not route training
 through a party that cannot comply.
@@ -662,18 +671,20 @@ This protection continues if the provider changes terms, retains data,
 trains or otherwise acts outside its permission.
 
 For you, transmission to obtain the service alone is not Sharing
-with the provider, commissioning training or authorizing reuse.
+with the provider, commissioning training, directing Productive Use
+of the provider's Modification or authorizing reuse.
 It requires no separate notice, contract or permission check under
-sections 2, 4–6, 12, 18 or 19. No act of the provider is attributed
+sections 2, 4–6, 12, 18, 19 or 22. No act of the provider is attributed
 to you merely because you used the service. A conflict between the
 provider's terms and its own NCRL duties does not bar your ordinary
 use under section 12.
 
-Your own distribution to others, network operation, training,
-commissioning of training or deliberate supply for another's reuse
-remains subject to the applicable terms. Acting for an excluded
-party or intentionally routing its training through a user account
-is not independent use. The safe harbor gives the provider no rights.
+Your own distribution to others, network operation, Productive Use,
+training, commissioning of training or deliberate supply for
+another's reuse remains subject to the applicable terms. Acting for
+an excluded party or intentionally routing its training through a
+user account is not independent use. The safe harbor gives the
+provider no rights.
 
 No Schedule may shift a provider's conduct, consent burden or
 publication duties to an independent user. Merely choosing a service
@@ -712,3 +723,58 @@ lacks the necessary permission, it must not begin or continue the
 affected processing under NCRL. Exclusion under section 18 controls
 even for ordinary service. Section 8 alone governs acts needed to
 meet outstanding disclosure obligations during exclusion.
+
+22. Productive Use of Modifications
+
+(a) Trigger. Before first putting each Modification to Productive
+Use, publish its complete Corresponding Source as specified below.
+This condition applies without a Schedule, even for internal, offline,
+automated or one-time use. It requires no Sharing, remote interaction,
+payment or product launch. It applies whether you made the Modification
+yourself or obtained it from someone else.
+
+Productive Use means using a Modification in business or production
+operations, commercial research and development, product development
+or the provision of commercial services. This includes prototyping,
+design, testing, validation and manufacturing for those purposes,
+even if the project never reaches production.
+
+(b) Boundaries. Merely making or holding a private Modification
+does not trigger this section. Personal study, non-production
+research and temporary experiments are outside it only to the extent
+they serve none of the purposes in (a). Later use of that version
+or reliance on the results of your experiment for such a purpose
+counts as Productive Use from that point. Publish that version's
+source before the change of purpose. Actual use controls, not
+labels, duration, organizational structure or location.
+
+(c) Responsibility. If you use the Modification as described in (a)
+or direct someone to do so for you, you must ensure publication.
+This includes work through employees, affiliates, contractors and
+hosted systems. One complete release may satisfy all responsible
+parties. Merely choosing a service or receiving its results does not
+make an independent customer responsible for the provider's version.
+Section 21(d) remains in force.
+
+(d) Release. For each distinct version actually used, provide its
+complete, editable Corresponding Source under this same NCRL version,
+in accordance with sections 1, 4 and 5. Identify the version, its
+base, the changes and their dates. Include the build scripts,
+configuration and any patches applied at build time or runtime
+needed to reproduce the version actually used. A patch alone, an
+internal repository or an offer to supply source on request is
+insufficient.
+
+Provide a stable, publicly discoverable download free of charge,
+without registration, approval, extra terms or technical locks.
+Maintain access throughout Productive Use and for at least three
+years from the later of first Productive Use and complete publication
+of that version. An existing public release of the exact source
+suffices if you ensure it meets these conditions.
+
+(e) Scope. This section does not require publication for use of the
+unmodified Work. It covers the Modification, not independent inputs,
+designs, outputs, products or models merely because the Modification
+helped create them or a resulting product was later used to train
+a model. Sections 0, 1 and 19–20 continue to apply independently.
+Publication does not authorize an excluded party to use the material.
