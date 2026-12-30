@@ -1,0 +1,588 @@
+DGPL 1.0 — Draft 3
+SPDX-License-Identifier: LicenseRef-DGPL-1.0-draft.3
+
+This is a standalone, source-available license. Sections 0–17 rework
+the provisions of AGPLv3. Sections 18–21 are integral to every grant.
+There is no alternative grant under AGPLv3.
+
+Permission to reproduce and distribute this license document unchanged,
+including to apply it to other works, is independent of the grants below.
+
+0. Works and acts
+
+The Work is the material a rights holder designates under this version
+of DGPL. It can include software, documentation, examples, research,
+datasets, annotations, benchmarks, configurations or model parameters.
+Each licensor grants only rights it can license. A designation does not
+cover independent third-party material simply because it is nearby.
+
+A Modification is a change to, translation of, or incorporation of the
+Work that needs a licensor's permission. Covered Material means the Work
+and its Modifications. Sections 19 and 20 separately require licensing
+of training materials and models. They do not presume that learning
+from a work makes a model a derivative work under copyright law.
+
+To Share is to enable another person or entity to receive a copy.
+Network interaction alone is not Sharing. Ordinary output is not Covered
+Material unless it contains protected parts of Covered Material. Special
+rules for producing training inputs apply under section 19.
+
+You are the person or entity exercising rights. Eligibility requires
+that you are not excluded under section 18 and that your rights have
+not been terminated under section 8 without reinstatement.
+
+1. Corresponding Source
+
+Source is the form people actually prefer for making changes. Any other
+form is a Non-Source Form. Corresponding Source includes everything
+needed to modify, build, install and run the specific version: source
+files, interfaces, specially required libraries, configuration and build
+scripts. For data it includes the editable records, schema, documentation
+and transformations needed to recreate the supplied form. For a model
+it includes the Model Source in section 20.
+
+You may omit files automatically reproducible from the supplied source,
+ordinary components of the operating system or toolchain, and unchanged
+general-purpose tools freely available to recipients. Identify necessary
+external dependencies and versions. These exceptions do not excuse
+missing parameters, custom tools or other requirements of section 20.
+
+2. Conditional grant
+
+Each licensor grants you, while eligible, a worldwide, nonexclusive,
+royalty-free license for the duration of its applicable rights to use,
+run, copy, modify, extract, reuse, display, perform, Share and make
+Covered Material available, commercially or otherwise. This covers
+copyright, related rights and database rights the licensor controls.
+The grant cannot be revoked at will. Section 11 governs patents.
+No trademark license is granted.
+
+These permissions are subject to this entire license. In particular,
+section 18 limits who receives permission. Sections 19–21 condition
+permission to copy, adapt, extract or otherwise use protected material
+for training. No private-use, service or outsourcing provision overrides
+those limits. No platform default supplies training permission.
+Section 21(d) protects independent users. The provider's own acts,
+starting with collection, are subject to section 21(f).
+
+Otherwise you may run and change Covered Material privately without
+publishing it. Apart from ordinary use of a service under section
+21(d), you may furnish it to eligible contractors solely to
+work for you under your direction, on terms requiring confidentiality
+and no independent use or retention. This alone does not invoke sections
+4–6. You must pass on this license and the notices, and comply with
+sections 13 and 18–21 where applicable.
+
+Licensors expressly reserve text and data mining rights wherever
+reservation is possible, including under Article 4(3) of EU Directive
+2019/790. DGPL licenses mining only on these terms. Nothing here
+restricts acts lawful without this license, including fair use,
+mandatory research exceptions and use of unprotected facts or ideas.
+Section 21(e) distinguishes actual independent rights from claims
+based on platform defaults.
+
+3. Technical measures
+
+If you Share Covered Material, you waive, to the extent you can, any
+right to invoke anti-circumvention law against someone bypassing a
+technical measure to exercise rights granted here. You must not use
+such measures to defeat those rights.
+
+4. Sharing unchanged Source
+
+Preserve copyright, attribution, license, rights-reservation and warranty
+notices, including supplied electronic rights information and identifiers.
+Supply this complete license with each copy. At public download endpoints
+you control, also express the licensor's text and data mining reservation
+in machine-readable form. You may charge for copies, service or support,
+subject to the free access requirements below.
+
+5. Sharing modified Source
+
+Meet section 4, identify the changes and their dates prominently, and
+license the entire resulting work under this same version of DGPL.
+Interactive interfaces that display legal notices must identify the
+applicable license, how to obtain it, the right to redistribute and
+the absence of warranty where applicable.
+
+Separate, independent works assembled on the same medium or in the
+same collection do not become subject to DGPL merely by aggregation.
+Packaging a single combined work as separate components does not
+remove the obligation to license the whole.
+
+6. Sharing Non-Source Forms
+
+Comply with sections 4 and 5 as applicable. Provide the exact
+Corresponding Source under this license in a documented, machine-
+readable format, without special access keys. Use one of these methods:
+
+  (a) supply it with the copy on a durable medium;
+  (b) with a physical product, give a written offer to any possessor,
+      valid for at least three years and throughout any longer period
+      of spare parts or support for that product, for a free download
+      or a physical copy at no more than reasonable delivery cost;
+  (c) for occasional noncommercial transfers, pass along the valid
+      offer you received under (b);
+  (d) for a download, offer equivalent access to the source without
+      additional charge alongside it, keeping any linked source
+      available for as long as the download is offered; or
+  (e) for peer-to-peer transfers, identify a public location offering
+      both forms without charge under (d).
+
+When you transfer possession and use of a consumer product or an item
+for a dwelling, permanently or for a fixed term, supply the procedures,
+authorization keys and other information needed to install and run
+modified versions on it, unless nobody retains that ability. This
+does not require support for changes or network access for a version
+that materially disrupts the network. None of these options replaces
+section 20 publication.
+
+7. Additional terms
+
+For contributions you control, you may give additional permissions or
+require reasonable attribution, change marking, protection against
+misrepresentation, limits on publicity or trademark use, different
+warranty or liability terms, or indemnity for obligations a distributor
+voluntarily assumes for others. Identify these terms in or alongside
+the affected source files. They cannot waive another licensor's rights.
+
+Recipients may remove additional permissions when Sharing and disregard
+other added restrictions not authorized here. Sections 18–21 and all
+eligibility and publication conditions are part of DGPL itself. They
+cannot be removed as additional terms.
+
+8. Termination and restoration
+
+Exceeding this grant or failing a condition automatically ends your
+rights under this license, including patent rights. Stop unauthorized
+acts and remedy the failure, including any missing publication. Once
+all violations cease, rights from each licensor resume provisionally
+unless that licensor finally terminates them. Restoration is permanent
+if the licensor gives no reasonable notice within 60 days after
+cessation, or if this is its first notice to you under DGPL and you
+fully cure within 30 days after receiving it.
+
+Section 18 is a separate eligibility test. Restoration does not
+override exclusion, and acquiring another copy does not cure either.
+Accrued publication obligations survive. During termination or exclusion
+the sole permission retained is to do what is strictly necessary to
+complete, correct and maintain required releases, source offers and
+notices for prior acts. It does not permit continued training or
+deployment. Restoration is prospective and does not settle past claims.
+Compliant, eligible recipients keep their own grants. A platform's
+breach does not terminate an independent user's rights. No cure or
+notice is required of the user for conduct protected by section 21(d).
+
+9. Acceptance
+
+Possession of a copy alone requires no acceptance. If you rely on
+this license for an act requiring permission, including making a copy
+on receipt, you accept its conditions for that act. Without it you
+must have another lawful basis.
+
+10. Downstream rights
+
+Each eligible recipient obtains rights directly from the licensors
+on these terms, not by sublicense. DGPL gives no one authority to
+accept platform training terms on another rights holder's behalf.
+A transfer of control, merger, division or transfer of a business
+gives an eligible successor access to the Corresponding Source its
+predecessor holds or can reasonably obtain. No transaction passes
+rights to an excluded party.
+
+Do not restrict the exercise of DGPL rights further, including through
+royalties, conflicting contracts or patent claims against authorized
+acts. You need not police unrelated recipients. Section 18 governs
+directed supply and action for others.
+
+11. Patents
+
+Each contributor licensing its contribution here grants each eligible
+recipient a worldwide, nonexclusive, royalty-free patent license to
+make, have made, use, offer, sell, import, modify and distribute its
+contributed version. This covers present and future claims it can
+license that would be infringed by an authorized implementation of
+that version, not claims implicated only by later changes.
+
+If you knowingly depend on a patent permission to Share a version or
+enable a recipient's use, make its Corresponding Source freely
+available to eligible recipients on a public server, forgo the benefit
+for that version, or secure equivalent protection for those recipients.
+This applies when you know of a specific, apparently valid patent
+that would otherwise be infringed in the relevant country.
+
+Patent permissions you grant to selected recipients as part of the
+same distribution arrangement extend to all eligible recipients of
+that work and its Modifications. Do not Share under an arrangement
+that pays a distributor according to distribution volume in return
+for patent protection that denies or penalizes a DGPL right. Other
+patent defenses and implied licenses remain available.
+
+12. Conflicting obligations
+
+An order, contract, duty of confidentiality or third-party license
+that prevents compliance does not excuse it. If you cannot meet both
+sets of obligations, do not undertake the affected act under DGPL.
+In particular, do not start training if the required release would
+violate law or rights you cannot clear.
+
+13. Network interaction
+
+If you modify Covered Material and let users interact remotely with
+that version over a network, prominently offer every such user free
+network access to its Corresponding Source throughout the interaction.
+Provide a working link in the interface or, for an API, in its responses
+or readily visible documentation. This applies even without Sharing.
+
+If you serve a model subject to section 20, identify the version
+and link to its public Model Source in the same way, modified or not.
+Access to source never confers rights on an excluded party. There
+is no special permission to combine works under conflicting licenses.
+
+14. Versions
+
+Only the version identified above applies. A later draft, release or
+change of repository contents does not alter an existing grant. Use
+another version only with authorization from the relevant rights holders.
+
+15. Warranty
+
+To the extent the law allows, contributors provide the material as is,
+without express or implied warranties, including fitness, accuracy,
+merchantability and noninfringement. You bear the risk and costs of
+use, correction and repair unless separately agreed in writing.
+
+16. Liability
+
+Except as required by law or accepted in writing, licensors and
+distributors are not liable for losses arising from use or inability
+to use the material, including lost data, profits, interruption or
+indirect damages, even if warned of the risk.
+
+17. Local effect
+
+Apply sections 15 and 16 to the fullest extent local law permits,
+respecting mandatory remedies and separately assumed warranties.
+No exclusion applies to personal injury or to property loss caused by
+intent or gross negligence where that exclusion is prohibited by law.
+
+If a provision cannot be enforced, limit it only as required in that
+jurisdiction and preserve the independent provisions. Where lawful,
+a grant inseparable from an invalid condition falls with it rather
+than becoming an unconditional grant. This does not restrict statutory
+rights or displace mandatory law.
+
+18. No Capture — group-wide exclusion
+
+(a) Affiliation. An entity may be an individual or any organization.
+Its Group includes itself, every entity directly or indirectly
+controlling it, controlled by it or under common control with it.
+All such entities are affiliates for this license. Control
+means the power, alone or jointly, to direct management or policy,
+including through votes, board appointments, contracts, beneficial
+ownership, nominees or equivalent arrangements. It includes control
+through any number of intermediaries. Include controlled foundations,
+joint ventures, shell entities and proxies regardless of legal form,
+country, brand or business line. A purchase, passive investment or
+ordinary service relationship alone does not establish control.
+
+(b) Conduct. A Group is excluded if any member, or members acting
+together or through others, engage in any of these practices:
+
+  (1) A member has trained, adapted or commissioned a general-purpose
+      or foundation model using publicly available third-party works,
+      directly or through base models or synthetic data, and any
+      member does either of the following for that model, a related
+      version or a successor, even if training preceded receipt of
+      the Work:
+
+      (i) materially blocks or degrades lawful research for public users
+          by policy, filtering or capability limits while exempting
+          an internal or favored version from the equivalent limit;
+          this includes research on software, science, model training
+          and evaluation; or
+     (ii) offers a general-purpose model or capability tier externally
+          to selected customers, partners or invitees while withholding
+          substantially equivalent capability from the public on
+          published, reasonably obtainable, nondiscriminatory terms.
+
+  (2) They miss a required release under sections 19–20, omit or
+      withdraw a required component during the access period, or evade
+      those conditions, including by deliberately concealing provenance
+      or control, splitting operations or acting through another party.
+      This ground applies to every model type, including private and
+      single-purpose models.
+
+  (3) They put into effect or maintain a platform term, setting or
+      practice that claims or enables Platform Reuse of third-party
+      content by default, or rely on such a default to collect, supply
+      or train on that content. Section 21 defines these terms. The
+      default itself suffices, whether or not training has begun, the
+      content is under DGPL, an opt-out exists or a separate grant is
+      asserted. This is an eligibility test, not a finding of unlawful
+      training. Users do not trigger it merely by using the platform.
+
+(c) Limits on (b)(1) only. Disregard restrictions strictly required
+by law, proportionate safeguards against concrete unlawful or harmful
+acts, and consistently applied public prices, quotas or capacity queues
+that do not mask preferential access. A freely downloadable equivalent
+model with the unrestricted capabilities and rights to use, study and
+modify them removes that asymmetry. An internal-only model is not an
+external offer under (ii). One noncommercial test is exempt from (ii)
+for up to 90 consecutive days from first external access per family.
+The exemption ends on commercial use or expiry, whichever comes first.
+Continued selective access then counts immediately. Renaming does not
+restart the period. None of these rules delays or excuses a DGPL release.
+
+(d) Simultaneous effect. At the triggering act or missed deadline,
+every member and affiliate in (a) is excluded in full, simultaneously,
+without notice, whether or not it participated, knew or benefited.
+Except for the narrow compliance permission in section 8, no DGPL
+rights arise or continue for any of them on existing or future copies.
+This includes running, copying, scraping, training, evaluation, hosting,
+modification and distribution to the extent permission is required.
+Prior compliant acts are not undone. Group exclusion determines each
+member's eligibility; it does not itself establish agency, contract
+assent or joint liability.
+
+All new affiliates join the exclusion immediately on affiliation.
+Successors and transferees continuing the triggering business, and
+their Groups, are included immediately. Separation, reorganization
+or transfer does not release an already excluded member before (f).
+
+(e) No indirect route. Personnel, agents, contractors, data suppliers
+and infrastructure providers acting for or at the direction of an
+excluded Group are excluded for those acts, including acts by automated
+systems. Unrelated clients and independent activities are unaffected
+unless the provider itself is an affiliate. You must not knowingly
+provide Covered Material, access to it or related services for an
+excluded party to perform an act requiring permission under DGPL.
+General public hosting, required publication and ordinary use under
+section 21(d) are not directed supply. Knowing the platform's policies
+or exclusion does not by itself change that result. No such act gives
+an excluded provider any rights.
+
+(f) Requalification. Exclusion ends for the affected Group and included
+entities only after 30 consecutive days of publicly verifiable correction
+of all triggering conduct across them, including full publication of
+overdue material. For (b)(3), withdraw the default claim, disable
+default reuse for existing as well as new accounts and content, and
+stop using or supplying previously collected inputs on that basis.
+An opt-out for one account is not a group-wide correction.
+A fresh trigger restarts the period. Eligibility then
+returns automatically and prospectively, subject to section 8.
+The 30 days are not a grace period for continued use. No list,
+announcement or individual designation is needed to apply this section.
+
+19. Training reciprocity
+
+(a) Trigger. Permission to copy, extract, adapt, assemble or otherwise
+process Covered Material for model training is expressly conditional
+on sections 19–21. A model is a computational system whose
+parameters or decision rules are learned from data. References to
+parameters include learned rules. Training includes using material
+as examples, targets, labels, feedback, rewards or teacher signals to
+fit or update parameters, directly or via preprocessing, embeddings, generated
+training sets or distillation. Pretraining, continued training,
+fine-tuning, adapters and reinforcement learning all count. There
+is no minimum share of a training set, commercial threshold, or
+exception for internal use, experiments or outsourced work.
+
+Merely running software as a tool on unrelated data, inference,
+retrieval without learning, or evaluation that does not feed training
+is not training. Reusing protected content from those steps or training
+inputs derived from it as a learning signal does count.
+Other conditions, including sections 13 and 18, still apply.
+
+(b) Chain of use. Keep the origin, version, supplied rights information
+and processing history with training inputs or in a linked manifest
+throughout conversion and ingestion. When supplying intermediate
+datasets, synthetic examples, features or teacher outputs prepared
+from Covered Material for such training, pass on the record and these
+terms and license your rights in those materials under DGPL. Before
+directed delivery of Covered Material or such intermediates for
+training, including to a contractor, obtain express acceptance of this
+license, highlighting sections 18–21. Document the accepting party,
+authority, version and date. Public release under section 20 requires
+the notices and manifest, not an acceptance gate. Do not route training
+through a party that cannot comply.
+
+(c) Results. Release each model produced by the training, including
+each trained component with its required base, under this same DGPL
+version with the complete Model Source. This is a condition on use
+of the inputs whether or not the result itself is copyrightable.
+It applies again when you build on the resulting parameters, merge,
+compress or distill the model, or use it to generate inputs for
+another training run under this grant. It does not reach an unrelated
+model just because it shares a platform or an independently obtained
+base. An independent base is not relicensed by this provision.
+
+Before starting, secure the necessary publication rights and assess
+privacy risks in both the source package and the resulting weights.
+If you commission or perform training under DGPL, you are responsible
+for compliance. A single complete publication on behalf of all
+responsible parties satisfies them all.
+
+20. Public Model Source
+
+(a) Contents. Publish a versioned package sufficient for recipients
+to run, study, modify, retrain and redistribute the actual model:
+
+  (1) complete learned parameters in their editable training precision,
+      architecture, tokenizer if used, configurations, adapters,
+      and all required base weights. Supply any deployed conversion
+      or the exact means of recreating it. An API, paper, reduced
+      substitute, quantized preview or adapter alone is insufficient;
+  (2) editable code and instructions for data preparation, training,
+      validation, inference and conversion, including dependencies,
+      settings, hyperparameters, available seeds and necessary
+      checkpoints, and a description of the hardware and computation
+      needed to repeat the process;
+  (3) the input manifest, all lawfully redistributable training data
+      and, for data you cannot redistribute, a description of sources,
+      scale, composition, selection, labeling, filtering, processing
+      and lawful access or substitutes sufficient to build a
+      substantially equivalent dataset without revealing private data.
+      Use a public manifest that protects personal and confidential
+      information without omitting required provenance;
+  (4) the model version, the covered projects and revisions used,
+      changes, notices, this license and instructions for obtaining
+      and verifying the components.
+
+Publish your portions under this version of DGPL. Independent components
+retain their own compatible terms. Exact, freely downloadable versions
+may be linked instead of duplicated if you ensure continued access.
+Recipients must be able to exercise the rights above for the complete
+model. A restricted or unavailable base is not a data exception.
+
+(b) Deadline. Publish each version before its first production use
+(including internal use), Sharing outside the training team, remote
+service or use to start a separate run, whichever comes first. In
+all cases publish the last state of each completed, stopped or
+abandoned run within 30 days of its last parameter update. For an
+ongoing run publish the latest state every 30 days from the first
+covered update. For a model created without a training run, including
+a merge or conversion, the outside deadline is 30 days after creation.
+A pause, rename or handoff cannot reset the clock.
+Temporary checkpoints used only within that run need not be published
+separately unless required above. The training team comprises only
+eligible participants working on that run under section 2.
+
+(c) Access. Provide a stable public download, free of charge, without
+registration, approval, extra terms or technical locks. Keep each
+release accessible for at least three years from publication and
+throughout any longer use, distribution or service of that version
+by you. Identify the download with every distributed model and under
+section 13. You may use an independent archive but remain responsible
+for availability. Public access is not a license for excluded parties.
+
+21. Platforms — user protection and provider duties
+
+(a) Scope. A platform is any service that receives, hosts, transmits
+or processes content for others, including repositories, clouds,
+collaboration tools, social networks, assistants, APIs and plugins.
+Platform Reuse means collecting, retaining, transforming, supplying
+or using content for training by or for a provider, its Group or
+another party in connection with the service. It includes public
+and private content, prompts, outputs, logs and intermediates derived
+from them. Routing through a mirror, affiliate, broker or contractor
+does not change the origin of a service copy.
+
+Providing the requested service without repurposing content is not
+Platform Reuse. This includes hosting, indexing for retrieval,
+transient inference and training solely for a customer on its express
+instructions without independent reuse. Sections 18–20 still apply.
+Independent recipients acting outside the provider's operations on
+ordinary public terms remain subject to sections 19–20 for training.
+A provider, affiliate or delegate collecting inputs for the service's
+own models cannot avoid this section by using public downloads,
+crawlers, intermediaries or a second copy.
+
+(b) No implied choice. A default is any arrangement that treats
+Platform Reuse as permitted without the separate choice in (c).
+Default-on or preselected settings, failure to opt out, silence,
+upload, publication, forking, continued use, general assent to terms,
+bundled service-improvement language and unilateral changes do not
+constitute that choice. None creates, expands or replaces permission
+under DGPL, waives a mining reservation or excuses publication.
+
+(c) Prior opt-in. DGPL permits Platform Reuse of Covered Material
+or section 19(b) intermediates only if, before collection for that
+purpose, the provider obtains a voluntary, separate, affirmative
+opt-in from the rights holders or authorized representatives with
+authority over every affected portion. The option must start off;
+declining must not cost access to the underlying non-training service.
+An uploader, administrator or intermediary has no such authority
+merely by holding that role.
+
+Identify the materials and revisions, training purpose, model or
+family, recipients including affiliates, and time period. Record the
+choice, authority, terms shown and date. Keep verifiable evidence for
+the period of reliance; provide relevant proof to the affected licensor
+on reasonable request, protecting unrelated and personal information.
+Pass the scope and provenance to each training recipient. Obtain a
+fresh opt-in before any expansion. Allow withdrawal as easily as assent
+and stop future reuse under DGPL upon withdrawal, including from
+retained copies. Notify each recipient relying on that opt-in promptly;
+they too must stop. Withdrawal does not undo past compliant acts or
+discharge accrued publication obligations.
+
+Where both apply, this choice and acceptance under section 19(b)
+must be obtained separately. Opt-in never restores eligibility,
+releases a model from sections 19–20 or imposes an acceptance gate
+on public downloads.
+
+(d) Independent user safe harbor. If eligible and acting for your own
+purposes, you may use any platform, even an excluded one, to host,
+publish, fork, sync, back up, collaborate, search, request inference
+or otherwise work with Covered Material. You need not investigate
+the provider, review or negotiate its terms, change settings, opt out,
+monitor its conduct, stop submissions or migrate to keep DGPL rights.
+This protection continues if the provider changes terms, retains data,
+trains or otherwise acts outside its permission.
+
+For you, transmission to obtain the service alone is not Sharing
+with the provider, commissioning training or authorizing reuse.
+It requires no separate notice, contract or permission check under
+sections 2, 4–6, 12, 18 or 19. No act of the provider is attributed
+to you merely because you used the service. A conflict between the
+provider's terms and its own DGPL duties does not bar your ordinary
+use under section 12.
+
+Your own distribution to others, network operation, training,
+commissioning of training or deliberate supply for another's reuse
+remains subject to the applicable terms. Acting for an excluded
+party or intentionally routing its training through a user account
+is not independent use. The safe harbor gives the provider no rights.
+
+(e) Independent rights. Calling a platform term an independent grant
+does not satisfy this section or defeat section 18. DGPL neither
+creates nor cancels a legally effective grant made outside it. Such
+a grant stands on its own authority and scope under applicable law;
+it cannot supply missing rights from others through DGPL. Section 2
+continues to protect acts that do not require this license.
+
+(f) Provider duties from receipt. For every act requiring permission
+under DGPL, each platform operator and processor must itself qualify
+and comply from the first collection, copy or extraction, whether
+the data comes from users, public sources or intermediaries. The
+provider, not the user, must establish its authority, preserve supplied
+rights information and keep service copies separate from training
+inputs. A provider cannot borrow the user's grant or shift these
+conditions to the user through its terms, defaults or delegates.
+
+For ordinary service, DGPL permits only processing, retention and
+onward transfer necessary to fulfill the user's request. Delegate
+processing only to eligible parties acting on those instructions.
+This does not prevent user-directed publication or distribution;
+recipients obtain their own rights under section 10. Delete service
+copies when no longer needed, except as required by law; isolate
+legally retained copies from other use. Ordinary service permission
+does not cover the provider's own evaluation, benchmarking, product
+improvement or training. Platform Reuse requires opt-in under (c) before
+collection for that purpose. Sections 18–20, including the release
+deadlines, apply separately to all training. If a provider
+lacks the necessary permission, it must not begin or continue the
+affected processing under DGPL. Exclusion under section 18 controls
+even for ordinary service. Section 8 alone governs acts needed to
+meet outstanding disclosure obligations during exclusion.
