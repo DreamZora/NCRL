@@ -1,5 +1,5 @@
-No-Capture Reciprocal License (NCRL) 1.0 — Draft 9
-SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.9
+No-Capture Reciprocal License (NCRL) 1.0 — Draft 10
+SPDX-License-Identifier: LicenseRef-NCRL-1.0-draft.10
 
 This is a standalone, source-available license. Sections 0–17 rework
 the provisions of AGPLv3. Sections 18–22 are integral to every grant.
@@ -638,9 +638,7 @@ version with the complete Model Source. This is a condition on use
 of the inputs whether or not the result itself is copyrightable.
 It applies again when you build on the resulting parameters, merge,
 compress or distill the model, or use it to generate inputs for
-another training run under this grant. It does not reach an unrelated
-model just because it shares a platform or an independently obtained
-base. An independent base is not relicensed by this provision.
+another training run under this grant.
 
 If you rely on NCRL to process Covered Material as a provider or
 processor, you must release under section 20 each model actually
@@ -649,14 +647,39 @@ Covered Interaction Data. Subject to section 2, this is a condition
 of the original processing and extends to the further results
 described above. Failure to obtain the required opt-in does not
 waive this condition. Publication does not retroactively authorize
-training. Collection, storage or answering a request alone does not
-require release of the model that handled it.
+training.
 
 Before starting, secure the necessary publication rights and assess
 privacy risks in both the source package and the resulting weights.
 If you commission or perform training under NCRL, you are responsible
 for compliance. A single complete publication on behalf of all
 responsible parties satisfies them all.
+
+(d) Independent model safe harbor. Assess each model version separately.
+A version may remain proprietary if it is not itself Covered Material,
+is not a result covered by (c) and was not trained or updated using
+Covered Material, Covered Interaction Data or learning signals derived
+from either under (a). You may choose its license to the extent you
+hold the necessary rights.
+
+Neither commercial use nor proprietary licensing alone requires
+release of weights, training code or other Model Source. Collecting
+or storing data, answering requests, performing inference, retrieving
+information without learning or evaluating a model without feeding
+training likewise does not by itself trigger release.
+
+Models do not inherit a release duty merely because they share an
+owner, Group, infrastructure, deployment, platform or independently
+obtained base. Exclusion under section 18 affects eligibility, not
+which models must be released. Training a later version does not
+by itself subject an earlier version to release.
+
+This safe harbor grants no permission to process data and does not
+limit sections 18 or 21. It does not exempt results under (c), even
+if they never directly encountered the original inputs. An independent
+base is not relicensed, but any base weights required by section 20(a)
+must still be made available on compatible terms. If that is not
+lawfully possible, section 12 bars that training under NCRL.
 
 20. Public Model Source
 
